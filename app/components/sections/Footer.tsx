@@ -1,0 +1,69 @@
+'use cache';
+import Link from 'next/link';
+
+const links = [
+  { label: 'Strona główna', href: '/' },
+  { label: 'Usługi', href: '/uslugi' },
+  { label: 'Realizacje', href: '/realizacje' },
+  { label: 'Cennik', href: '/cennik' },
+  { label: 'Kontakt', href: '/kontakt' },
+];
+
+export default async function Footer() {
+  return (
+    <footer className="footer border-main/30 border-t">
+      <div className="wrapper grid gap-8 py-10 md:grid-cols-3">
+        {/* Marka */}
+        <div>
+          <p className="text-main text-xl font-bold">Adek.dev</p>
+          <p className="mt-2 text-sm text-white/60">
+            Strony internetowe dopasowane do charakteru Twojej firmy i potrzeb klientów. Pomagam
+            przekuć pomysł w estetyczną, funckjonalną i przejrzystą stronę, która buduje zaufanie i
+            pozwala zaprezentować to, co masz do zaoferowania.
+          </p>
+        </div>
+
+        {/* Nawigacja */}
+        <nav aria-label="Stopka">
+          <p className="text-main text-sm font-semibold tracking-wide uppercase">Nawigacja</p>
+          <ul className="mt-3 space-y-2">
+            {links.map(({ label, href }) => (
+              <li key={href}>
+                <Link href={href} className="hover:text-main transition-colors">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        {/* Kontakt */}
+        <div>
+          <p className="text-main text-sm font-semibold tracking-wide uppercase">Kontakt</p>
+          <ul className="mt-3 space-y-2">
+            <li>
+              <a href="mailto:contact@adek.dev" className="hover:text-main transition-colors">
+                contact@adek.dev
+              </a>
+            </li>
+            <li>
+              <a href="/kontakt" className="hover:text-main transition-colors">
+                Napisz do mnie
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      {/* Dolny pasek */}
+      <div className="border-main/30 wrapper border-t">
+        <div className="wrapper flex flex-col items-center justify-between gap-2 py-4 text-sm sm:flex-row">
+          <p>© {new Date().getFullYear()} Adek.dev. Wszelkie prawa zastrzeżone.</p>
+          <Link href="/polityka-prywatnosci" className="hover:text-main transition-colors">
+            Polityka prywatności
+          </Link>
+        </div>
+      </div>
+    </footer>
+  );
+}

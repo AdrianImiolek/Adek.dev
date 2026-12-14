@@ -19,7 +19,10 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@/assets/imgs/*": ["./app/assets/imgs/*"],
+      "@/componentsUi/*": ["./app/components/ui/*"],
+      "@/components/*": ["./app/components/*"]
     }
   },
   "include": [
