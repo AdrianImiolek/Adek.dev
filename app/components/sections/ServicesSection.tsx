@@ -12,7 +12,8 @@ export default function ServicesSection() {
       id: 1,
       cardTitle: 'Tworzenie i projektowanie stron internetowych',
       cardImg: Service1,
-      cardText: 'Tworzę i projektuję strony intertowe lmao',
+      cardText:
+        'Tworzę i projektuję strony internetowe od podstaw: od pomysłu i układu po gotową, responsywną witrynę dopasowaną do Twojej firmy.',
       cardBtnText: 'Dowiedz się więcej',
       cardBtnLink: '/uslugi',
       cardBtnClass: 'card-btn',
@@ -67,6 +68,7 @@ export default function ServicesSection() {
               key={id}
               cardTitle={cardTitle}
               cardImg={cardImg}
+              cardImgAlt=""
               cardText={cardText}
               cardBtnText={cardBtnText}
               cardBtnLink={cardBtnLink}

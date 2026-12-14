@@ -1,4 +1,3 @@
-'use client';
 import { CaretRight } from '@boxicons/react';
 import Text from '../ui/Text';
 

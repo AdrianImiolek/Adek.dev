@@ -5,6 +5,7 @@ import Text from './Text';
 interface Props {
   cardTitle: string;
   cardImg: StaticImageData;
+  cardImgAlt?: string;
   cardText: string;
   cardBtnText: string;
   cardBtnLink: string;
@@ -16,6 +17,7 @@ interface Props {
 export default function Card({
   cardTitle,
   cardImg,
+  cardImgAlt = '',
   cardText,
   cardBtnText,
   cardBtnLink,
@@ -24,7 +26,7 @@ export default function Card({
   isProject,
 }: Props) {
   return (
-    <div className="card border-main/30 bg-black-light row-span-5 grid grid-rows-subgrid gap-y-0 rounded-2xl border p-4">
+    <article className="card border-main/30 bg-black-light row-span-5 grid grid-rows-subgrid gap-y-0 rounded-2xl border p-4">
       {isProject ? (
         <h3 className="pt-3 pb-3 text-center text-2xl font-bold">
           {isCommercial ? `Projekt komercyjny: ${cardTitle}` : `Projekt własny: ${cardTitle}`}
@@ -37,7 +39,7 @@ export default function Card({
           className="rounded-md object-cover"
           src={cardImg}
           fill={true}
-          alt="smth"
+          alt={cardImgAlt}
           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
         />
       </div>
@@ -47,9 +49,10 @@ export default function Card({
           link={cardBtnLink}
           className={cardBtnClass}
           text={cardBtnText}
+          ariaLabel={`${cardBtnText}: ${cardTitle}`}
           internal={true}
         />
       </div>
-    </div>
+    </article>
   );
 }

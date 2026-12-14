@@ -38,10 +38,15 @@ export default function ContactSection() {
 
           <Text text="Masz pomysł na stronę, ale nie wiesz, od czego zacząć? Napisz do mnie i porozmawiamy o Twoich potrzebach, wspólnie uporządkujemy pomysły i zastanowimy się, co najlepiej sprawdzi się w Twojej firmie." />
 
+          <address className="not-italic">
           <ul className="divide-main/15 border-main/15 mt-10 divide-y border-y">
             {contacts.map(({ id, icon, label, link, linkContent }) => (
               <li key={id}>
-                <a href={link} target="_blank" rel="noreferrer" className="group">
+                <a
+                  href={link}
+                  {...(link.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
+                  className="group"
+                >
                   <div className="flex items-center gap-4 py-5">
                     <span className="bg-main/10 text-main flex h-11 w-11 shrink-0 items-center justify-center rounded-xl duration-100 group-hover:scale-105 group-hover:transition-all">
                       {icon}
@@ -60,6 +65,7 @@ export default function ContactSection() {
               </li>
             ))}
           </ul>
+          </address>
         </div>
 
         {/* Right column */}

@@ -6,10 +6,18 @@ import FAQ from '@/app/components/sections/FAQ';
 import Text from '@/app/components/ui/Text';
 import TitleH3 from '@/app/components/ui/TitleH3';
 import ProcessSection from '@/app/components/sections/ProcessSection';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Cennik',
+  description:
+    'Sprawdź, co dokładnie zawiera każdy pakiet: Basic, Standard i Premium. Jasne zasady płatności i uczciwe ceny.',
+  alternates: { canonical: '/cennik' },
+};
 
 export default function CennikPage() {
   return (
-    <main>
+    <main id="main">
       <HeroSubPage
         textAccent={heroData.heroTitle.textAccent}
         textPlain={heroData.heroTitle.textPlain}

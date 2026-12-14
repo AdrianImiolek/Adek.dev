@@ -10,7 +10,7 @@ import Text from '../ui/Text';
 
 export default function ProjectsSection() {
 
-  const btn = "Więcej o projekcie"
+  const btn = 'Więcej o projekcie';
   const realizacje = [
     {
       id: 1,
@@ -44,7 +44,8 @@ export default function ProjectsSection() {
       id: 3,
       cardTitle: 'Springfield',
       cardImg: Springfield,
-      cardImgAlt: 'Strona główna Springfield: SKOŃCZ TO I OTWÓRZ DOKUMENT Z CLAUDEM I STWÓRZ MD ',
+      cardImgAlt:
+        'Strona główna Springfield: narzędzie do zarządzania projektami dla kreatywnych zespołów',
       cardText:
         'Strona reklamuje narzędzia do zarządzania projektami, stworzonego z myślą o kreatywnych zespołach i organizacji ich codziennej pracy.',
       cardBtnText: btn,
@@ -57,6 +58,7 @@ export default function ProjectsSection() {
       id: 4,
       cardTitle: 'Kawusia',
       cardImg: Kawusia,
+      cardImgAlt: 'Strona główna Kawusi: zdjęcie kawy i hasło „Od pierwszej kawy do stałego klienta”',
       cardText:
         'Strona internetowa kawiarni prezentująca ofertę lokalu, jego charakter i najważniejsze informacje dla osób planujących wizytę.',
       cardBtnText: btn,
@@ -69,6 +71,7 @@ export default function ProjectsSection() {
       id: 5,
       cardTitle: 'Plant Search',
       cardImg: PlantDatabase,
+      cardImgAlt: 'Aplikacja Plant Search do wyszukiwania roślin i przeglądania informacji o nich',
       cardText:
         'Aplikacja do wyszukiwania roślin i przeglądania informacji o różnych gatunkach, ułatwiająca miłośnikom roślin poznawanie ich właściwości.',
       cardBtnText: btn,
@@ -86,11 +89,23 @@ export default function ProjectsSection() {
 
       <div className="uslugi-cards-container grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
         {realizacje.map(
-          ({ id, cardTitle, cardImg, cardText, cardBtnText, cardBtnLink, cardBtnClass, commercial, project}) => (
+          ({
+            id,
+            cardTitle,
+            cardImg,
+            cardImgAlt,
+            cardText,
+            cardBtnText,
+            cardBtnLink,
+            cardBtnClass,
+            commercial,
+            project,
+          }) => (
             <Card
               key={id}
               cardTitle={cardTitle}
               cardImg={cardImg}
+              cardImgAlt={cardImgAlt}
               cardText={cardText}
               cardBtnText={cardBtnText}
               cardBtnLink={cardBtnLink}

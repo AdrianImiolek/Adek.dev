@@ -6,9 +6,17 @@ type Props = {
   link: string;
   sending?: boolean;
   internal: boolean;
+  ariaLabel?: string;
 };
 
-export default function GreenButton({ className = "", text, link, sending, internal }: Props) {
+export default function GreenButton({
+  className = '',
+  text,
+  link,
+  sending,
+  internal,
+  ariaLabel,
+}: Props) {
   return className === 'form-btn' ? (
     <button
       type="submit"
@@ -20,6 +28,7 @@ export default function GreenButton({ className = "", text, link, sending, inter
   ) : internal ? (
     <Link
       href={link}
+      aria-label={ariaLabel}
       className={`${className} bg-main text-black-dark hover:shadow-main/30 relative rounded-2xl p-4 font-bold transition-all duration-300 hover:-translate-y-2 hover:shadow-lg`}
     >
       {text}
@@ -27,7 +36,8 @@ export default function GreenButton({ className = "", text, link, sending, inter
   ) : (
     <a
       target="_blank"
-      rel="noopener nooreferrer"
+      rel="noopener noreferrer"
+      aria-label={ariaLabel ? `${ariaLabel} (otwiera się w nowej karcie)` : undefined}
       className={`${className} bg-main text-black-dark hover:shadow-main/30 relative rounded-2xl p-4 font-bold transition-all duration-300 hover:-translate-y-2 hover:shadow-lg`}
       href={link}
     >

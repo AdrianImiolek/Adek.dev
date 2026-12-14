@@ -6,7 +6,6 @@ import FAQ from '@/app/components/sections/FAQ';
 import Text from '@/app/components/ui/Text';
 import TitleH3 from '@/app/components/ui/TitleH3';
 import { heroData, nextSteps, faqData } from './data';
-import ContactForm from '@/app/components/ui/ContactForm';
 import ContactSection from '@/app/components/sections/ContactSection';
 
 export const metadata: Metadata = {
@@ -17,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function KontaktPage() {
   return (
-    <main>
+    <main id="main">
       <HeroSubPage
         textAccent={heroData.heroTitle.textAccent}
         textPlain={heroData.heroTitle.textPlain}

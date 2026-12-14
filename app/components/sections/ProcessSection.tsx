@@ -58,7 +58,7 @@ export default function ProcessSection() {
         potrzebujesz, uporządkujemy pomysły i przejdziemy przez kolejne etapy tworzenia strony."/>
 
 
-      <div className="how-it-works grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:gap-10 md:pt-10 lg:pt-20">
+      <ol className="how-it-works grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:gap-10 md:pt-10 lg:pt-20">
         {proces.map(({ id, title, text, colStart, rowStart }) => (
           <Process
             key={id}
@@ -69,7 +69,7 @@ export default function ProcessSection() {
             rowStart={rowStart}
           />
         ))}
-      </div>
+      </ol>
     </Section>
   );
 }

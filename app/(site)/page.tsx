@@ -2,16 +2,18 @@ import GreenButton from '@/componentsUi/GreenButton';
 import DarkBlackButton from '@/componentsUi/DarkBlackButton';
 import CodeCard from '@/app/components/ui/CodeCard';
 import ServicesSection from '@/components/sections/ServicesSection';
-import ProjectsSection from '@/components/sections/ProjectsSection';
-import ProcessSection from '@/components/sections/ProcessSection';
 import PricesSection from '@/components/sections/PricesSection';
-import ContactSection from '../components/sections/ContactSection';
 import AboutUsSection from '../components/sections/AboutUsSection';
 import HeroTitle from '../components/ui/HeroTitle';
 import HeroText from '../components/ui/HeroText';
 import Section from '../components/ui/Section';
 import SectionTitle from '../components/ui/SectionTitle';
 import Text from '../components/ui/Text';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
 
 export default function HomePage() {
   const contactCtaData = {
@@ -22,7 +24,7 @@ export default function HomePage() {
   };
 
   return (
-    <main>
+    <main id="main">
       <section className="hero md:pt-20 md:pb-20">
         <div className="hero-content wrapper grid grid-cols-1 md:grid-cols-2 md:gap-10">
           <div className="flex flex-col">

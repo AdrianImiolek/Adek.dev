@@ -10,10 +10,18 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Nieprawidłowe dane." }, { status: 400 });
   }
 
-  const { name, email, phone, message, website } = body as Record<string, string>;
+  const { name, email, phone, message, website, consent } = body as Record<string, string>;
 
   // Honeypot filled in = bot. Pretend success.
   if (website) return NextResponse.json({ ok: true });
+
+  // Checkbox zgody wysyłany jest przez FormData jako "on"
+  if (!consent) {
+    return NextResponse.json(
+      { error: "Wymagana zgoda na przetwarzanie danych osobowych." },
+      { status: 400 },
+    );
+  }
 
   if (
     !name?.trim() || name.length > 100 ||

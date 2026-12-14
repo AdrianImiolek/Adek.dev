@@ -23,8 +23,14 @@ export default function Nav() {
   useEffect(() => {
     document.body.style.overflow = isMenuOpen ? 'hidden' : '';
 
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsMenuOpen(false);
+    };
+    if (isMenuOpen) document.addEventListener('keydown', onKeyDown);
+
     return () => {
       document.body.style.overflow = '';
+      document.removeEventListener('keydown', onKeyDown);
     };
   }, [isMenuOpen]);
 
@@ -32,7 +38,7 @@ export default function Nav() {
     <header className="nav shadow-main bg-black-dark sticky top-0 z-1 shadow-md">
       <nav className="wrapper flex items-center justify-between" aria-label="Główna nawigacja">
         <Link href="/">
-          <Image src={Logo} width={150} height={100} alt="sex" priority />
+          <Image src={Logo} width={150} height={100} alt="Adek.dev – strona główna" priority />
         </Link>
 
         <button
@@ -66,11 +72,14 @@ export default function Nav() {
             </button>
           </li>
           {links.map(({ id, text, link }) => {
+            const isActive = pathname === link || pathname.startsWith(`${link}/`);
+
             return (
               <li key={id} className="m-5">
                 <Link
                   href={link}
-                  className={`relative p-5 text-xl transition-all duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-current after:transition-all after:duration-300 hover:text-gray-50 hover:after:w-full md:p-4 ${pathname === link ? 'active-link text-main after:w-full' : 'text-gray'}`}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`relative p-5 text-xl transition-all duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-current after:transition-all after:duration-300 hover:text-gray-50 hover:after:w-full md:p-4 ${isActive ? 'active-link text-main after:w-full' : 'text-gray'}`}
                   onClick={closeMenu}
                 >
                   {text}

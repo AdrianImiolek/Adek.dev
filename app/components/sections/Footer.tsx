@@ -18,7 +18,7 @@ export default async function Footer() {
           <p className="text-main text-xl font-bold">Adek.dev</p>
           <p className="mt-2 text-sm text-white/60">
             Strony internetowe dopasowane do charakteru Twojej firmy i potrzeb klientów. Pomagam
-            przekuć pomysł w estetyczną, funckjonalną i przejrzystą stronę, która buduje zaufanie i
+            przekuć pomysł w estetyczną, funkcjonalną i przejrzystą stronę, która buduje zaufanie i
             pozwala zaprezentować to, co masz do zaoferowania.
           </p>
         </div>
@@ -38,7 +38,7 @@ export default async function Footer() {
         </nav>
 
         {/* Kontakt */}
-        <div>
+        <address className="not-italic">
           <p className="text-main text-sm font-semibold tracking-wide uppercase">Kontakt</p>
           <ul className="mt-3 space-y-2">
             <li>
@@ -47,17 +47,17 @@ export default async function Footer() {
               </a>
             </li>
             <li>
-              <a href="/kontakt" className="hover:text-main transition-colors">
+              <Link href="/kontakt" className="hover:text-main transition-colors">
                 Napisz do mnie
-              </a>
+              </Link>
             </li>
           </ul>
-        </div>
+        </address>
       </div>
 
       {/* Dolny pasek */}
-      <div className="border-main/30 wrapper border-t">
-        <div className="wrapper flex flex-col items-center justify-between gap-2 py-4 text-sm sm:flex-row">
+      <div className="border-main/30 border-t">
+        <div className="wrapper flex flex-col items-center justify-between gap-2 text-sm sm:flex-row">
           <p>© {new Date().getFullYear()} Adek.dev. Wszelkie prawa zastrzeżone.</p>
           <Link href="/polityka-prywatnosci" className="hover:text-main transition-colors">
             Polityka prywatności

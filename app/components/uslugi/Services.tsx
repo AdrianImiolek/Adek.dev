@@ -19,8 +19,8 @@ export default function Services() {
       serviceIcon: <MonitorWide className="text-main mr-2" removePadding />,
       serviceTitle: 'Edycja i modernizacja istniejących stron',
       serviceText: 'Nie każda strona wymaga budowania od nowa, czasem wystarczy odświeżyć jej wygląd, poprawić niedziałające elementy lub rozbudować ją o nowe funkcjonalności.',
-      servicePerks: ["Odświeżenie wyglądu i układu strony", "Dodanie nowych sekcji i podstron","Poprawa wyświetlania na urzędzeniuach mobilnych","Wprowadzenie zmian w treściach i elementach graficznych","Poprawianie błędów i niedziałającyh funkcjonalności","Rozbudowa strony o nowe elementy i rozwiązania"],
-      serviceForWho: "Dla właścicieli stron, które wymagają odświeżenia, zmian lub dostosowanmia do rozwoju firmy.",
+      servicePerks: ["Odświeżenie wyglądu i układu strony", "Dodanie nowych sekcji i podstron","Poprawa wyświetlania na urządzeniach mobilnych","Wprowadzenie zmian w treściach i elementach graficznych","Poprawianie błędów i niedziałających funkcjonalności","Rozbudowa strony o nowe elementy i rozwiązania"],
+      serviceForWho: "Dla właścicieli stron, które wymagają odświeżenia, zmian lub dostosowania do rozwoju firmy.",
     },
      {
       id: 3,
@@ -28,7 +28,7 @@ export default function Services() {
       serviceTitle: 'Opieka nad stronami internetowymi',
       serviceText: 'Strona internetowa wymaga uwagi również po jej uruchomieniu. Zmienia się oferta firmy, pojawiają się nowe informacje, a czasem trzeba coś poprawić lub zaktualizować. Pomogę Ci zadbać o witrynę na co dzień, aby pozostała aktualna, sprawna i dopasowana do potrzeb Twojej działalności.',
       servicePerks: ["Aktualizowanie treści i zdjęć","Dodawanie nowych informacji i niewielkich sekcji","Wprowadzanie drobnych zmian wizualnych","Sprawdzanie poprawności działania strony","Pomoc w rozwiązywaniu bieżących problemów","Wsparcie w dalszym rozwoju witryny"],
-      serviceForWho: "Dla osób, które mają już swoją stronę internetową, ale nie chcą samodzielnie zajmować się jej aktualizacją i drobymi zmianami. To dobre rozwiązanie, jeśli zależy Ci na tym, aby witryna była na bieżąco, a w razie potrzeby mieć kogoś, do kogo możesz się zwrócić.",
+      serviceForWho: "Dla osób, które mają już swoją stronę internetową, ale nie chcą samodzielnie zajmować się jej aktualizacją i drobnymi zmianami. To dobre rozwiązanie, jeśli zależy Ci na tym, aby witryna była na bieżąco, a w razie potrzeby mieć kogoś, do kogo możesz się zwrócić.",
     },
   ];
 

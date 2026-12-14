@@ -7,13 +7,15 @@ import { faqData, heroData } from './data';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Cennik | Strony internetowe dla każdego',
-  description: "Sprawdź, co dokładnie zawiera każdy pakiet: Basic, Standanrd i Premium. Jasne zasady i uczciwe ceny."
-}
+  title: 'Usługi',
+  description:
+    'Tworzenie stron internetowych od podstaw, modernizacja istniejących witryn i opieka nad stroną. Zobacz, w czym mogę pomóc Twojej firmie.',
+  alternates: { canonical: '/uslugi' },
+};
 
 export default function Uslugi() {
   return (
-    <main>
+    <main id="main">
       <HeroSubPage
         textAccent={heroData.heroTitle.textAccent}
         textPlain={heroData.heroTitle.textPlain}
