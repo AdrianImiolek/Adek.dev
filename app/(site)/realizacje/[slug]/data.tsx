@@ -119,7 +119,7 @@ export const projects = [
     slug: 'springfield',
     commercial: false,
     title: 'Springfield',
-    projectInto: 'Era współpracy bez granic',
+    intro: 'Era współpracy bez granic',
     bgImg: "bg-[url('./assets/imgs/Springfield.webp')]",
     goals: [
       'Springfield to koncepcja strony internetowej promującej nowoczesne narzędzie do zarządzania pracą i współpracą zespołową. Projekt powstał z myślą o kreatywnych zespoła i firmach, które szukają sposobów na lepsząorganizację codziennych zadań.',
@@ -425,7 +425,7 @@ export const projects = [
         conceptDescription: [
           'W projekcie postawiłem na naturalne odcienie zieleni, które od razu kojarzą się z roślinami i przyrodą. Jasne tła zapewniają czytelność, a ciemniejszy akcent porządkuje układ i wyróżnia ważne elementy.',
         ],
-        conceptPalette: ['#00c950','#99a1af']
+        conceptPalette: ['#00c950', '#99a1af'],
       },
     ],
 

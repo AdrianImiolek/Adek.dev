@@ -1,3 +1,5 @@
+import kontaktImg from '@/assets/imgs/kontakt.jpg'
+
 export const heroData = {
   heroTitle: {
     textAccent: 'Porozmawiajmy',
@@ -8,7 +10,7 @@ export const heroData = {
     text: 'Napisz do mnie, nawet jeśli nie wiesz jeszcze, jakiej strony potrzebujesz. Konsultacja jest bezpłatna i do niczego nie zobowiązuje.',
   },
   heroImg: {
-    img: "bg-[url('/imgs/hero-kontakt.jpg')]",
+    img: kontaktImg,
   },
 };
 

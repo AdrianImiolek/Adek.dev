@@ -1,7 +1,7 @@
 import ContactForm from '../ui/ContactForm';
 import Section from '../ui/Section';
 import SectionTitle from '../ui/SectionTitle';
-import { Phone, Envelope, Instagram } from '@boxicons/react';
+import { Phone, Envelope, Facebook } from '@boxicons/react';
 import Text from '../ui/Text';
 
 const contacts = [
@@ -21,7 +21,7 @@ const contacts = [
   },
   {
     id: 3,
-    icon: <Instagram />,
+    icon: <Facebook />,
     label: 'Social media',
     link: 'https://facebook.com/adekdev',
     linkContent: 'facebook.com/adekdev',

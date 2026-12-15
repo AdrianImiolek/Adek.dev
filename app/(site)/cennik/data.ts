@@ -1,5 +1,5 @@
 import { packagePrice } from "@/app/lib/prices";
-
+import cennikImg from '@/assets/imgs/cennik.png'
 
 export const heroData = {
   heroTitle: {
@@ -11,7 +11,7 @@ export const heroData = {
     text: 'Każda firma ma inne potrzeby, dlatego wycena zawsze zależy od zakresu projektu. Poniżej znajdziesz orientacyjne pakiety, które pokazują, czego możesz się spodziewać. Bez ukrytych kosztów i bez niespodzianek, a koszt ustalamy z góry, zanim zaczniemy pracę.',
   },
   heroImg: {
-    img: "bg-[url('./assets/imgs/cennik.png')]",
+    img: cennikImg,
   },
 };
 

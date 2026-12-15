@@ -7,21 +7,12 @@ import HeroText from '@/app/components/ui/HeroText';
 import Text from '@/app/components/ui/Text';
 import Section from '@/app/components/ui/Section';
 import SectionTitle from '@/app/components/ui/SectionTitle';
-import { Check, ReactIcon, TailwindCss, ViteJs } from '@boxicons/react';
+import { Check} from '@boxicons/react';
 import HeroTitle from '@/app/components/ui/HeroTitle';
 import TitleH3 from '@/app/components/ui/TitleH3';
 import { Fragment } from 'react/jsx-runtime';
 import GreenButton from '@/app/components/ui/GreenButton';
 import DarkBlackButton from '@/app/components/ui/DarkBlackButton';
-
-// Ciemny tekst na jasnych tłach, jasny na ciemnych (czytelny kontrast próbek palety)
-function readableTextColor(hex: string) {
-  const value = parseInt(hex.replace('#', ''), 16);
-  const r = (value >> 16) & 255;
-  const g = (value >> 8) & 255;
-  const b = value & 255;
-  return (0.299 * r + 0.587 * g + 0.114 * b) / 255 > 0.6 ? '#140e0b' : '#ffffff';
-}
 
 export async function generateStaticParams() {
   const generatedProjects = projects.map((item) => ({ slug: item.slug }));
@@ -93,7 +84,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                   <li
                     key={index}
                     className="flex items-end justify-center rounded-2xl p-2"
-                    style={{ backgroundColor: color, color: readableTextColor(color) }}
+                    style={{ backgroundColor: color }}
                   >
                     <span>{color.toUpperCase()}</span>
                   </li>
@@ -126,7 +117,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <TitleH3 text="Zawartość strony" className="text-center" />
             <ul className="grid grid-cols-1 md:grid-cols-2">
               {contents.map((content, index) => (
-                <li className="flex items-center text-xl p-2" key={index}>
+                <li className="flex items-center p-2 text-xl" key={index}>
                   <Check className="text-main mr-2" removePadding aria-hidden="true" /> {content}
                 </li>
               ))}
