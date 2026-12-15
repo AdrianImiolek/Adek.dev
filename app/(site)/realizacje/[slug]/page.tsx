@@ -7,12 +7,13 @@ import HeroText from '@/app/components/ui/HeroText';
 import Text from '@/app/components/ui/Text';
 import Section from '@/app/components/ui/Section';
 import SectionTitle from '@/app/components/ui/SectionTitle';
-import { Check} from '@boxicons/react';
+import { Check } from '@boxicons/react';
 import HeroTitle from '@/app/components/ui/HeroTitle';
 import TitleH3 from '@/app/components/ui/TitleH3';
 import { Fragment } from 'react/jsx-runtime';
 import GreenButton from '@/app/components/ui/GreenButton';
 import DarkBlackButton from '@/app/components/ui/DarkBlackButton';
+import Image from 'next/image';
 
 export async function generateStaticParams() {
   const generatedProjects = projects.map((item) => ({ slug: item.slug }));
@@ -50,8 +51,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   return (
     <main id="main">
       <section className="hero relative flex items-center justify-center text-center md:pt-10 md:pb-10">
-        <div
-          className={`absolute top-0 right-0 bottom-0 left-0 z-[-2] ${projectData.bgImg} bg-cover`}
+        <Image
+          src={projectData.bgImg}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="-z-20 object-cover"
         />
         <div className="from-black-dark to-black-dark/70 absolute top-0 right-0 bottom-0 left-0 z-[-1] bg-linear-to-t from-10%"></div>
         <div>

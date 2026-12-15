@@ -12,13 +12,20 @@ import {
   ViteJs,
 } from '@boxicons/react';
 
+import type { StaticImageData } from 'next/image';
+import c2eImg from '@/assets/imgs/C2E.webp';
+import springfieldImg from '@/assets/imgs/Springfield.webp';
+import kawusiaImg from '@/assets/imgs/Kawusia.webp';
+import willowImg from '@/assets/imgs/Willow&Oak.webp';
+import plantImg from '@/assets/imgs/PlantDatabase.webp';
+
 export interface projects {
   slug: string;
   commercial: boolean;
   title: string;
   intro: string;
   goals: string[];
-  bgImg: string;
+  bgImg: StaticImageData;
 
   concepts: {
     conceptTitle: string;
@@ -33,7 +40,7 @@ export const projects = [
     commercial: false,
     title: 'C2E - Click To Escape',
     intro: 'Każde kliknięcie prowadzi do przygody',
-    bgImg: "bg-[url('./assets/imgs/C2E.webp')]",
+    bgImg: c2eImg,
     // Założenia projektu:
     goals: [
       "C2E to zespół miłośników escape roomów, który tworzy gry typu point-and-click. Moim zadaniem było zaprojektowanie i wykonanie strony internetowej, która przedstawia studio, jego członków oraz debiutancką grę „Trace: Trinity's Code”.",
@@ -120,7 +127,7 @@ export const projects = [
     commercial: false,
     title: 'Springfield',
     intro: 'Era współpracy bez granic',
-    bgImg: "bg-[url('./assets/imgs/Springfield.webp')]",
+    bgImg: springfieldImg,
     goals: [
       'Springfield to koncepcja strony internetowej promującej nowoczesne narzędzie do zarządzania pracą i współpracą zespołową. Projekt powstał z myślą o kreatywnych zespoła i firmach, które szukają sposobów na lepsząorganizację codziennych zadań.',
       'Głównym założeniem było stworzenie strony, która w przystępny sposób przedstawia ofertę produkltu, jego najważniejsze możliwości oraz korzyści płynące z jego wykorzystania.',
@@ -217,7 +224,7 @@ export const projects = [
     commercial: false,
     title: 'Kawusia',
     intro: 'Od pierwszej kawy do stałego klienta',
-    bgImg: "bg-[url('./assets/imgs/Kawusia.webp')]",
+    bgImg: kawusiaImg,
 
     // Założenia projektu:
     goals: [
@@ -306,7 +313,7 @@ export const projects = [
     commercial: false,
     title: 'Willow & Oak',
     intro: 'Zakorzenione w naturze, zaprojektowane do życia',
-    bgImg: "bg-[url('./assets/imgs/Willow&Oak.webp')]",
+    bgImg: willowImg,
 
     // Założenia projektu:
     goals: [
@@ -395,7 +402,7 @@ export const projects = [
     commercial: false,
     title: 'Plant Search',
     intro: 'Wyszukaj roślinę i poznaj ją od podszewki',
-    bgImg: "bg-[url('./assets/imgs/PlantDatabase.webp')]",
+    bgImg: plantImg,
 
     // Założenia projektu:
     goals: [
