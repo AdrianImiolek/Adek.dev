@@ -1,12 +1,12 @@
 import HeroSubPage from '@/app/components/sections/HeroSubPage';
-import { heroData, faqData, packagesData, paymentData } from './data';
+import { heroData, faqData, packagesData, paymentData, processData } from './data';
 import Section from '@/app/components/ui/Section';
 import SectionTitle from '@/app/components/ui/SectionTitle';
 import FAQ from '@/app/components/sections/FAQ';
 import Text from '@/app/components/ui/Text';
 import TitleH3 from '@/app/components/ui/TitleH3';
-import ProcessSection from '@/app/components/sections/ProcessSection';
 import type { Metadata } from 'next';
+import Process from '@/app/components/ui/Process';
 
 export const metadata: Metadata = {
   title: 'Cennik',
@@ -42,7 +42,29 @@ export default function CennikPage() {
         </ol>
       </Section>
 
-      <ProcessSection />
+      <Section className="proces">
+        <SectionTitle text1="Proces" text2="Od pomysłu do gotowej strony" />
+        <Text
+          text="Każdy projekt zaczyna się od rozmowy. Poznaję Twoje potrzeby, wspólnie ustalamy kierunek i
+              krok po kroku przechodzimy do realizacji. Wiesz, na jakim etapie jesteśmy i co będzie dalej.
+              Nie musisz mieć wszystkiego zaplanowanego od początku. Wspólnie ustalimy, czego
+              potrzebujesz, uporządkujemy pomysły i przejdziemy przez kolejne etapy tworzenia strony."
+        />
+
+        <ol className="how-it-works grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:gap-10 md:pt-10 lg:pt-20">
+          {processData.map(({ id, title, text, colStart, rowStart }) => (
+            <Process
+              key={id}
+              id={id}
+              title={title}
+              text={text}
+              colStart={colStart}
+              rowStart={rowStart}
+            />
+          ))}
+        </ol>
+      </Section>
+
       {packagesData.map(({ name, title, price, projectTime, descriptions, perks }, index) => {
         const reversed = index % 2 === 1;
 

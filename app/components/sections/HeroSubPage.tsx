@@ -1,13 +1,13 @@
 import HeroText from '@/app/components/ui/HeroText';
 import HeroTitle from '@/app/components/ui/HeroTitle';
-import Image from 'next/image';
+import Image, { StaticImageData } from 'next/image';
 
 interface Props {
   textAccent: string;
   textPlain: string;
   textAccent2: string;
   text: string;
-  heroImg: string;
+  heroImg: StaticImageData;
 }
 
 export default function HeroSubPage({ textAccent, textPlain, textAccent2, text, heroImg }: Props) {

@@ -15,6 +15,51 @@ export const heroData = {
   },
 };
 
+export const processData = [
+  {
+    id: 1,
+    title: 'Pierwsza rozmowa',
+    text: 'Poznaję Twoją firmę, pomysł i potrzeby. Rozmawiamy o celu strony, odbiorcach, charakterze marki i tym, co chcesz dzięki niej osiągnąć. Nie musisz mieć gotowego planu - pomogę Ci uporządkować pomysły i określić, od czego warto zacząć.',
+    colStart: 'md:col-start-1 ',
+    rowStart: 'md:row-start-1',
+  },
+  {
+    id: 2,
+    title: 'Plan i wycena',
+    text: 'Ustalamy zakres prac, potrzebne funkcje i wygląd strony. Omawiamy strukturę podstron, materiały oraz rozwiązania, które najlepiej sprawdzą się w Twoim przypadku. Na tej podstawie przygotowuję plan działania i wycenę, dzięki czemu od początku wiesz, czego możesz się spodziewać.',
+    colStart: 'md:col-start-2 ',
+    rowStart: 'md:row-start-2',
+  },
+  {
+    id: 3,
+    title: 'Projektowanie i tworzenie',
+    text: 'Przechodzę do projektowania i budowania Twojej strony. Dobieram układ, kolorystykę, typografię i rozwiązania dopasowane do charakteru Twojej marki. Na bieżąco pokazuję Ci efekty pracy, zbieram uwagi i wspólnie dopracowujemy wygląd oraz funkcjonalności.',
+    colStart: 'md:col-start-1 ',
+    rowStart: 'md:row-start-3',
+  },
+  {
+    id: 4,
+    title: 'Testy i poprawki',
+    text: 'Kiedy strona jest gotowa, dokładnie sprawdzam jej działanie. Testuję wyświetlanie na różnych urządzeniach, działanie formularzy, linków i najważniejszych funkcjonalności. Wprowadzam ustalone poprawki, aby przed publikacją wszystko było gotowe do działania.',
+    colStart: 'md:col-start-2 ',
+    rowStart: 'md:row-start-4',
+  },
+  {
+    id: 5,
+    title: 'Publikacja strony',
+    text: 'Po Twojej akceptacji przygotowuję stronę do uruchomienia i publikuję ją pod ustalonym adresem. Pomagam w kwestiach związanych z domeną i hostingiem, a następnie sprawdzam, czy witryna działa poprawnie już po publikacji.',
+    colStart: 'md:col-start-1 ',
+    rowStart: 'md:row-start-5',
+  },
+  {
+    id: 6,
+    title: 'Co dalej?',
+    text: 'Publikacja strony to nie musi być koniec naszej współpracy. Jeśli będziesz potrzebować zmian, aktualizacji lub nowych funkcjonalności, możemy wspólnie zaplanować dalszy rozwój witryny. Możesz również liczyć na pomoc w kwestiach związanych z jej utrzymaniem.',
+    colStart: 'md:col-start-2 ',
+    rowStart: 'md:row-start-6',
+  },
+];
+
 export const paymentData = [
   {
     stepTitle: 'Bezpłatna konsultacja',
