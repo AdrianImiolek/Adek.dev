@@ -15,7 +15,7 @@ export default async function Footer() {
       <div className="wrapper grid gap-8 py-10 md:grid-cols-3">
         {/* Marka */}
         <div>
-          <p className="text-main text-xl font-bold">Adek.dev</p>
+          <h2 className="text-main text-xl font-bold">Adek.dev</h2>
           <p className="mt-2 text-sm text-white/60">
             Strony internetowe dopasowane do charakteru Twojej firmy i potrzeb klientów. Pomagam
             przekuć pomysł w estetyczną, funkcjonalną i przejrzystą stronę, która buduje zaufanie i

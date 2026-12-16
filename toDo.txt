@@ -10,3 +10,4 @@
 - fix links (no referral no opener) - external = true
 - generate per page metadata
 - put data in one fucking file so when I change one, the change happens over every page
+- Change logo to svg and import it instead of png

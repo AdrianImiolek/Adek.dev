@@ -14,7 +14,7 @@ export default function FAQ({ question, answer }: Props) {
           className="inline transition-all duration-300 group-open:rotate-90"
           removePadding
         />
-        {question}
+        <h2>{question}</h2>
       </summary>
       <Text text={answer} className="pt-2 pl-4 md:pl-10" />
     </details>

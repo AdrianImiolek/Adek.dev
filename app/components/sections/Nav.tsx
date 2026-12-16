@@ -36,9 +36,15 @@ export default function Nav() {
 
   return (
     <header className="nav shadow-main bg-black-dark sticky top-0 z-1 shadow-md">
-      <nav className=" p-2 flex items-center justify-between" aria-label="Główna nawigacja">
-        <Link href="/" className='p-5'>
-          <Image src={Logo} width={150} height={100} alt="Adek.dev - strona główna" priority />
+      <nav className="flex items-center justify-between p-2" aria-label="Główna nawigacja">
+        <Link href="/" className="p-5">
+          <Image
+            src={Logo}
+            width={150}
+            alt="Adek.dev - strona główna"
+            priority
+            className="h-auto w-37.5"
+          />
         </Link>
 
         <button
