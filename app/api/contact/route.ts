@@ -8,13 +8,6 @@ const str = (v: unknown) => (typeof v === "string" ? v : "");
 
 export async function POST(req: Request) {
   // Limit prób na IP (usuń cały blok, jeśli bez limitu)
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
-  if (await isRateLimited(`contact:${ip}`)) {
-    return NextResponse.json(
-      { error: "Zbyt wiele prób. Spróbuj ponownie później." },
-      { status: 429 },
-    );
-  }
 
   const raw: unknown = await req.json().catch(() => null);
   if (!raw || typeof raw !== "object") {
