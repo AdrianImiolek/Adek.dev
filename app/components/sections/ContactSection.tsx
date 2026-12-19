@@ -1,4 +1,4 @@
-import ContactForm from '../ui/ContactForm';
+import ContactForm from './ContactForm';
 import Section from '../ui/Section';
 import SectionTitle from '../ui/SectionTitle';
 import { Phone, Envelope, Facebook } from '@boxicons/react';
@@ -7,21 +7,21 @@ import Text from '../ui/Text';
 const contacts = [
   {
     id: 1,
-    icon: <Phone />,
+    icon: <Phone aria-hidden="true" />,
     label: 'Telefon',
     link: 'tel:+48729339772',
     linkContent: '729 339 772',
   },
   {
     id: 2,
-    icon: <Envelope />,
+    icon: <Envelope aria-hidden="true" />,
     label: 'E-mail',
     link: 'mailto:contact@adek.dev',
     linkContent: 'contact@adek.dev',
   },
   {
     id: 3,
-    icon: <Facebook />,
+    icon: <Facebook aria-hidden="true" />,
     label: 'Social media',
     link: 'https://facebook.com/adekdev',
     linkContent: 'facebook.com/adekdev',
@@ -39,32 +39,35 @@ export default function ContactSection() {
           <Text text="Masz pomysł na stronę, ale nie wiesz, od czego zacząć? Napisz do mnie i porozmawiamy o Twoich potrzebach, wspólnie uporządkujemy pomysły i zastanowimy się, co najlepiej sprawdzi się w Twojej firmie." />
 
           <address className="not-italic">
-          <ul className="divide-main/15 border-main/15 mt-10 divide-y border-y">
-            {contacts.map(({ id, icon, label, link, linkContent }) => (
-              <li key={id}>
-                <a
-                  href={link}
-                  {...(link.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
-                  className="group"
-                >
-                  <div className="flex items-center gap-4 py-5">
-                    <span className="bg-main/10 text-main flex h-11 w-11 shrink-0 items-center justify-center rounded-xl duration-100 group-hover:scale-105 group-hover:transition-all">
-                      {icon}
-                    </span>
+            <ul className="divide-main/15 border-main/15 mt-10 divide-y border-y">
+              {contacts.map(({ id, icon, label, link, linkContent }) => (
+                <li key={id}>
+                  <a
+                    href={link}
+                    {...(link.startsWith('http') && {
+                      target: '_blank',
+                      rel: 'noopener noreferrer',
+                    })}
+                    className="group"
+                  >
+                    <div className="flex items-center gap-4 py-5">
+                      <span className="bg-main/10 text-main flex h-11 w-11 shrink-0 items-center justify-center rounded-xl duration-100 group-hover:scale-105 group-hover:transition-all">
+                        {icon}
+                      </span>
 
-                    <div>
-                      <p className="group-hover:text-main font-mono text-xs duration-300 group-hover:transition-colors">
-                        {label}
-                      </p>
-                      <p className="group-hover:text-main font-semibold text-white duration-300 group-hover:scale-105 group-hover:transition-all">
-                        {linkContent}
-                      </p>
+                      <div>
+                        <p className="group-hover:text-main font-mono text-xs duration-300 group-hover:transition-colors">
+                          {label}
+                        </p>
+                        <p className="group-hover:text-main font-semibold text-white duration-300 group-hover:scale-105 group-hover:transition-all">
+                          {linkContent}
+                        </p>
+                      </div>
                     </div>
-                  </div>
-                </a>
-              </li>
-            ))}
-          </ul>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </address>
         </div>
 

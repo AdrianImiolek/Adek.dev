@@ -1,0 +1,24 @@
+export const businessSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'Adek.dev',
+  url: 'https://adek.dev',
+  description: 'Strony internetowe dla firm: projekt, wykonanie, publikacja i opieka.',
+  email: 'contact@adek.dev',
+  areaServed: { '@type': 'Country', name: 'Polska' },
+  founder: { '@type': 'Person', name: 'Adrian Imiolek' },
+  serviceType: ['Tworzenie stron internetowych', 'Projektowanie stron internetowych','Modernizacja stron', 'Opieka nad stroną'],
+  telephone: "(+48) 729 339 772"
+};
+
+export function faqSchema(items: { faqQuestion: string; faqAnswer: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map(({ faqQuestion, faqAnswer }) => ({
+      '@type': 'Question',
+      name: faqQuestion,
+      acceptedAnswer: { '@type': 'Answer', text: faqAnswer },
+    })),
+  };
+}

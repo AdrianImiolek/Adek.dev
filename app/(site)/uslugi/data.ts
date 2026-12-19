@@ -1,4 +1,5 @@
 import uslugiImg from '@/assets/imgs/hero-uslugi.jpg'
+import { packagePrice } from '@/app/lib/prices';
 
 export const faqData = [
   {
@@ -17,7 +18,7 @@ export const faqData = [
     id: 3,
     faqQuestion: 'Ile kosztuje stworzenie strony internetowej?',
     faqAnswer:
-      'Cena zależy przede wszystkim od zakresy projektu, liczby podstron, potrzebnych funkcjonalności i stopnia rozbudowania strony. Proste strony internetowe zaczynają się już od 500 zł, a bardziej rozbudowane projekty wyceniam indywidualnie. Przed rozpoczęciem prac ustalamy wszystkie szczegóły, dzięki czemu dokładnie wiesz, co obejmuje wycena i ile będzie kosztować realizacja.',
+      `Cena zależy przede wszystkim od zakresy projektu, liczby podstron, potrzebnych funkcjonalności i stopnia rozbudowania strony. Proste strony internetowe zaczynają się już od ${packagePrice.basicPrice}, a bardziej rozbudowane projekty wyceniam indywidualnie. Przed rozpoczęciem prac ustalamy wszystkie szczegóły, dzięki czemu dokładnie wiesz, co obejmuje wycena i ile będzie kosztować realizacja.`,
   },
   {
     id: 4,

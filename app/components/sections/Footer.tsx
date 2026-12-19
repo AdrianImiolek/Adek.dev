@@ -25,7 +25,7 @@ export default async function Footer() {
 
         {/* Nawigacja */}
         <nav aria-label="Stopka">
-          <p className="text-main text-sm font-semibold tracking-wide uppercase">Nawigacja</p>
+          <h2 className="text-main text-sm font-semibold tracking-wide uppercase">Nawigacja</h2>
           <ul className="mt-3 space-y-2">
             {links.map(({ label, href }) => (
               <li key={href}>
@@ -39,7 +39,7 @@ export default async function Footer() {
 
         {/* Kontakt */}
         <address className="not-italic">
-          <p className="text-main text-sm font-semibold tracking-wide uppercase">Kontakt</p>
+          <h2 className="text-main text-sm font-semibold tracking-wide uppercase">Kontakt</h2>
           <ul className="mt-3 space-y-2">
             <li>
               <a href="mailto:contact@adek.dev" className="hover:text-main transition-colors">
@@ -56,7 +56,7 @@ export default async function Footer() {
       </div>
 
       {/* Dolny pasek */}
-      <div className="border-main/30 border-t">
+      <div className="border-main/10 border-t">
         <div className="wrapper flex flex-col items-center justify-between gap-2 text-sm sm:flex-row">
           <p>© {new Date().getFullYear()} Adek.dev. Wszelkie prawa zastrzeżone.</p>
           <Link href="/polityka-prywatnosci" className="hover:text-main transition-colors">

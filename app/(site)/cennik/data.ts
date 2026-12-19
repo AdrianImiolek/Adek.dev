@@ -82,7 +82,7 @@ export const packagesData = [
   {
     name: 'Basic',
     title: 'Prosta strona na dobry początek',
-    price: packagePrice.basicPrice,
+    price: `Od ${packagePrice.basicPrice}`,
     projectTime: '1 tydzień',
     descriptions: [
       'Dla jednoosobowych działalności, początkujących firm i lokalnych usługodawców, którzy potrzebują wizytówki w sieci: prostej, czytelnej i gotowej w krótkim czasie.',
@@ -119,7 +119,7 @@ export const packagesData = [
   {
     name: 'Standard',
     title: 'Więcej miejsca na Twoją ofertę',
-    price: packagePrice.standardPrice,
+    price: `Od ${packagePrice.standardPrice}`,
     projectTime: '1-2 tygodnie',
     descriptions: [
       'Dla firm, które mają więcej do pokazania: kilka usług, rozbudowaną ofertę albo potrzebę przedstawienia marki w bardziej dopracowany sposób.',
@@ -161,7 +161,7 @@ export const packagesData = [
   {
     name: 'Premium',
     title: 'Rozwiązanie dopasowane do większych potrzeb',
-    price: 'Wycen indywidualna',
+    price: 'Wycena indywidualna',
     projectTime: 'Zależy od zakresu prac',
     descriptions: [
       'Dla firm o większych wymaganiach, które potrzebują czegoś więcej niż standardowej strony: unikalnego wyglądu, dodatkowych funkcji lub nietypowego rozwiązania.',

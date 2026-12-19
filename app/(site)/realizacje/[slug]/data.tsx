@@ -75,22 +75,22 @@ export const projects = [
     technologies: [
       {
         name: 'HTML',
-        icon: <Html5 className="m-2" removePadding fill="#e34f26" />,
+        icon: <Html5 className="m-2" removePadding fill="#e34f26" aria-hidden="true" />,
         text: 'Struktura strony i semantyczny podział na sekcje',
       },
       {
         name: 'CSS',
-        icon: <Css3 className="m-2" removePadding fill="#1572b6" />,
+        icon: <Css3 className="m-2" removePadding fill="#1572b6" aria-hidden="true" />,
         text: 'Stylowanie elementów i tworzenie responsywnego układu',
       },
       {
         name: 'JavaScript',
-        icon: <TailwindCss className="m-2" removePadding fill="#f7df1e" />,
+        icon: <TailwindCss className="m-2" removePadding fill="#f7df1e" aria-hidden="true" />,
         text: 'Interakcje na stronie o bsługa nawigacji',
       },
       {
         name: 'GitHub Pages',
-        icon: <Github className="m-2" removePadding fill="#ffffff" />,
+        icon: <Github className="m-2" removePadding fill="#ffffff" aria-hidden="true" />,
         text: 'Publikacja strony i hosting gotowego projektu',
       },
     ],
@@ -129,8 +129,8 @@ export const projects = [
     intro: 'Era współpracy bez granic',
     bgImg: springfieldImg,
     goals: [
-      'Springfield to koncepcja strony internetowej promującej nowoczesne narzędzie do zarządzania pracą i współpracą zespołową. Projekt powstał z myślą o kreatywnych zespoła i firmach, które szukają sposobów na lepsząorganizację codziennych zadań.',
-      'Głównym założeniem było stworzenie strony, która w przystępny sposób przedstawia ofertę produkltu, jego najważniejsze możliwości oraz korzyści płynące z jego wykorzystania.',
+      'Springfield to koncepcja strony internetowej promującej nowoczesne narzędzie do zarządzania pracą i współpracą zespołową. Projekt powstał z myślą o kreatywnych zespołach i firmach, które szukają sposobów na lepszą organizację codziennych zadań.',
+      'Głównym założeniem było stworzenie strony, która w przystępny sposób przedstawia ofertę produktu, jego najważniejsze możliwości oraz korzyści płynące z jego wykorzystania.',
       'Chciałem połączyć profesjonalny charakter strony biznesowej z bardziej przyjaznym i lekkim wyglądem. Zależało mi, aby nawet rozbudowana oferta była latwa do zrozumienia, a potencjalny klient mógł szybko znaleźć informacje, których szuka.',
     ],
     concepts: [
@@ -158,27 +158,27 @@ export const projects = [
     technologies: [
       {
         name: 'React',
-        icon: <ReactIcon className="m-2" removePadding fill="#61DBFB" />,
+        icon: <ReactIcon className="m-2" removePadding fill="#61DBFB" aria-hidden="true" />,
         text: 'Środowisko developerskie i budowanie aplikacji',
       },
       {
         name: 'Vite',
-        icon: <ViteJs className="m-2" removePadding fill="#ffc31b" />,
+        icon: <ViteJs className="m-2" removePadding fill="#ffc31b" aria-hidden="true" />,
         text: 'Środowisko developerskie i budowanie aplikacji',
       },
       {
         name: 'Tailwind',
-        icon: <TailwindCss className="m-2" removePadding fill="#00bcff" />,
+        icon: <TailwindCss className="m-2" removePadding fill="#00bcff" aria-hidden="true" />,
         text: 'Stylowanie elementów i tworzenie responsywnego układu',
       },
       {
         name: 'Motion',
-        icon: <MotionJs className="m-2" removePadding fill="#ffffff" />,
+        icon: <MotionJs className="m-2" removePadding fill="#ffffff" aria-hidden="true" />,
         text: 'Tworzenie animacji i efektów przejścia',
       },
       {
         name: 'Vercel',
-        icon: <Vercel className="m-2" removePadding fill="#ffffff" />,
+        icon: <Vercel className="m-2" removePadding fill="#ffffff" aria-hidden="true" />,
         text: 'Publikacja strony i hosting gotowego projektu',
       },
     ],
@@ -261,22 +261,22 @@ export const projects = [
     technologies: [
       {
         name: 'React',
-        icon: <ReactIcon className="m-2" removePadding fill="#61DBFB" />,
+        icon: <ReactIcon className="m-2" removePadding fill="#61DBFB" aria-hidden="true" />,
         text: 'Środowisko developerskie i budowanie aplikacji',
       },
       {
         name: 'Vite',
-        icon: <ViteJs className="m-2" removePadding fill="#ffc31b" />,
+        icon: <ViteJs className="m-2" removePadding fill="#ffc31b" aria-hidden="true" />,
         text: 'Środowisko developerskie i budowanie aplikacji',
       },
       {
         name: 'Tailwind',
-        icon: <TailwindCss className="m-2" removePadding fill="#00bcff" />,
+        icon: <TailwindCss className="m-2" removePadding fill="#00bcff" aria-hidden="true" />,
         text: 'Stylowanie elementów i tworzenie responsywnego układu',
       },
       {
         name: 'Vercel',
-        icon: <Vercel className="m-2" removePadding fill="#ffffff" />,
+        icon: <Vercel className="m-2" removePadding fill="#ffffff" aria-hidden="true" />,
         text: 'Publikacja strony i hosting gotowego projektu',
       },
     ],
@@ -350,22 +350,22 @@ export const projects = [
     technologies: [
       {
         name: 'HTML',
-        icon: <Html5 className="m-2" removePadding fill="#e34f26" />,
+        icon: <Html5 className="m-2" removePadding fill="#e34f26" aria-hidden="true" />,
         text: 'Struktura strony i semantyczny podział na sekcje',
       },
       {
         name: 'CSS',
-        icon: <Css3 className="m-2" removePadding fill="#1572b6" />,
+        icon: <Css3 className="m-2" removePadding fill="#1572b6" aria-hidden="true" />,
         text: 'Stylowanie elementów i tworzenie responsywnego układu',
       },
       {
         name: 'JavaScript',
-        icon: <Javascript className="m-2" removePadding fill="#f7df1e" />,
+        icon: <Javascript className="m-2" removePadding fill="#f7df1e" aria-hidden="true" />,
         text: 'Slajder z realizacjami, rozwijane FAQ i obsługa nawigacji',
       },
       {
         name: 'GitHub Pages',
-        icon: <Github className="m-2" removePadding fill="#ffffff" />,
+        icon: <Github className="m-2" removePadding fill="#ffffff" aria-hidden="true" />,
         text: 'Publikacja strony i hosting gotowego projektu',
       },
     ],
@@ -439,27 +439,27 @@ export const projects = [
     technologies: [
       {
         name: 'React',
-        icon: <ReactIcon className="m-2" removePadding fill="#61DBFB" />,
+        icon: <ReactIcon className="m-2" removePadding fill="#61DBFB" aria-hidden="true" />,
         text: 'Budowa interfejsu z wielokrotnego użytku komponentów',
       },
       {
         name: 'React Router',
-        icon: <ReactRouter className="m-2" removePadding fill="#ffffff" />,
+        icon: <ReactRouter className="m-2" removePadding fill="#ffffff" aria-hidden="true" />,
         text: 'Nawigacja między widokami po stronie klienta',
       },
       {
         name: 'Vite',
-        icon: <ViteJs className="m-2" removePadding fill="#ffc31b" />,
+        icon: <ViteJs className="m-2" removePadding fill="#ffc31b" aria-hidden="true" />,
         text: 'Środowisko developerskie i budowanie aplikacji',
       },
       {
         name: 'Tailwind',
-        icon: <TailwindCss className="m-2" removePadding fill="#00bcff" />,
+        icon: <TailwindCss className="m-2" removePadding fill="#00bcff" aria-hidden="true" />,
         text: 'Stylowanie elementów i tworzenie responsywnego układu',
       },
       {
         name: 'Node.js',
-        icon: <Nodejs className="m-2" removePadding fill="#5fa04e" />,
+        icon: <Nodejs className="m-2" removePadding fill="#5fa04e" aria-hidden="true" />,
         text: 'Własny backend pośredniczący w zapytaniach do zewnętrznego API',
       },
       {

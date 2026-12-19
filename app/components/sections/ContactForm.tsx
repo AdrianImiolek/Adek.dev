@@ -1,7 +1,7 @@
 'use client';
 
 import { FormEvent, useState } from 'react';
-import GreenButton from './GreenButton';
+import GreenButton from '../ui/GreenButton';
 
 type Status = 'idle' | 'sending' | 'success' | 'error';
 
@@ -46,6 +46,7 @@ export default function ContactForm() {
     <form
       onSubmit={handleSubmit}
       className="border-main/30 bg-black-light flex flex-col justify-between rounded-3xl border p-6 md:p-8"
+      aria-label="Formularz kontaktowy"
     >
       <div className="grid gap-5 md:grid-cols-2">
         <label className="block text-sm font-medium">
@@ -58,7 +59,7 @@ export default function ContactForm() {
             autoComplete="name"
             disabled={sending}
             className={inputClass}
-            placeholder='Jan Kowalski'
+            placeholder="Jan Kowalski"
           />
         </label>
         <label className="block text-sm font-medium">
@@ -70,7 +71,7 @@ export default function ContactForm() {
             autoComplete="email"
             disabled={sending}
             className={inputClass}
-            placeholder='jan.kowalski@gmail.com'
+            placeholder="jan.kowalski@gmail.com"
           />
         </label>
       </div>
@@ -84,7 +85,7 @@ export default function ContactForm() {
           maxLength={9}
           disabled={sending}
           className={inputClass}
-          placeholder='435778291'
+          placeholder="435778291"
         />
       </label>
 
@@ -95,7 +96,7 @@ export default function ContactForm() {
           required
           minLength={10}
           rows={5}
-          placeholder="Cześć Adrian! Potrzebuje strony :)"
+          placeholder="Cześć Adrian! Potrzebuję strony :)"
           disabled={sending}
           className={`${inputClass} resize-y`}
         />
@@ -110,6 +111,12 @@ export default function ContactForm() {
         aria-hidden="true"
         className="hidden"
       />
+      <div aria-hidden="true" className="sr-only">
+        <label>
+          Nie wypełniaj tego pola
+          <input name="fax_number" type="text" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       <label className="mt-5 flex items-start gap-3 text-sm text-white/80">
         <input
           name="consent"
@@ -137,9 +144,15 @@ export default function ContactForm() {
 
       <div aria-live="polite" className="mt-4 min-h-6 text-center text-sm">
         {status === 'success' && (
-          <p className="text-main">Dziękuję! Wiadomość wysłana, odezwę się wkrótce.</p>
+          <p role="status" className="text-main">
+            Dziękuję! Wiadomość wysłana, odezwę się wkrótce.
+          </p>
         )}
-        {status === 'error' && <p className="text-red-400">{error}</p>}
+        {status === 'error' && (
+          <p role="alert" className="text-red-400">
+            {error}
+          </p>
+        )}
       </div>
     </form>
   );

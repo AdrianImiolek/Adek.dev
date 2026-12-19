@@ -7,6 +7,8 @@ import Text from '@/app/components/ui/Text';
 import TitleH3 from '@/app/components/ui/TitleH3';
 import type { Metadata } from 'next';
 import Process from '@/app/components/ui/Process';
+import JsonLd from '@/app/components/JsonLd';
+import { faqSchema } from '@/app/lib/schema';
 
 export const metadata: Metadata = {
   title: 'Cennik',
@@ -18,6 +20,7 @@ export const metadata: Metadata = {
 export default function CennikPage() {
   return (
     <main id="main">
+      <JsonLd data={faqSchema(faqData)} />
       <HeroSubPage
         textAccent={heroData.heroTitle.textAccent}
         textPlain={heroData.heroTitle.textPlain}

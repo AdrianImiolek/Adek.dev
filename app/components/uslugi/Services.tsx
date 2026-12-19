@@ -1,4 +1,4 @@
-import { CheckShield, Code, MonitorWide, Shield, TrendingUp } from '@boxicons/react';
+import { CheckShield, Code, MonitorWide} from '@boxicons/react';
 import Section from '../ui/Section';
 import SectionTitle from '../ui/SectionTitle';
 import Text from '../ui/Text';
@@ -8,7 +8,7 @@ export default function Services() {
   const service = [
     {
       id: 1,
-      serviceIcon: <Code className="text-main mr-2" removePadding/>,
+      serviceIcon: <Code className="text-main mr-2" removePadding aria-hidden="true" />,
       serviceTitle: 'Tworzenie i projektowanie stron internetowych',
       serviceText: 'Twoja firma zasługuje na własne miejsce w internecie. Tworzę strony od podstaw, dbając o ich wygląd, funkcjonalność i dopasowane do potrzeb Twojego biznesu',
       servicePerks: ["Indywidualny projekt dopasowany do Twojej marki", "Przejrzysty układ i intuicyjna nawigacja","Kodowanie i wdrożenie strony internetowej","Responsywność na telefonach, tabletach i komputerach","Podstawowa optymalizacja i SEO","Testowanie i przygotowanie strony do publikacji"],
@@ -16,7 +16,7 @@ export default function Services() {
     },
     {
       id: 2,
-      serviceIcon: <MonitorWide className="text-main mr-2" removePadding />,
+      serviceIcon: <MonitorWide className="text-main mr-2" removePadding aria-hidden="true" />,
       serviceTitle: 'Edycja i modernizacja istniejących stron',
       serviceText: 'Nie każda strona wymaga budowania od nowa, czasem wystarczy odświeżyć jej wygląd, poprawić niedziałające elementy lub rozbudować ją o nowe funkcjonalności.',
       servicePerks: ["Odświeżenie wyglądu i układu strony", "Dodanie nowych sekcji i podstron","Poprawa wyświetlania na urządzeniach mobilnych","Wprowadzenie zmian w treściach i elementach graficznych","Poprawianie błędów i niedziałających funkcjonalności","Rozbudowa strony o nowe elementy i rozwiązania"],
@@ -24,7 +24,7 @@ export default function Services() {
     },
      {
       id: 3,
-      serviceIcon: <CheckShield className="text-main mr-2" removePadding />,
+      serviceIcon: <CheckShield className="text-main mr-2" removePadding aria-hidden="true" />,
       serviceTitle: 'Opieka nad stronami internetowymi',
       serviceText: 'Strona internetowa wymaga uwagi również po jej uruchomieniu. Zmienia się oferta firmy, pojawiają się nowe informacje, a czasem trzeba coś poprawić lub zaktualizować. Pomogę Ci zadbać o witrynę na co dzień, aby pozostała aktualna, sprawna i dopasowana do potrzeb Twojej działalności.',
       servicePerks: ["Aktualizowanie treści i zdjęć","Dodawanie nowych informacji i niewielkich sekcji","Wprowadzanie drobnych zmian wizualnych","Sprawdzanie poprawności działania strony","Pomoc w rozwiązywaniu bieżących problemów","Wsparcie w dalszym rozwoju witryny"],

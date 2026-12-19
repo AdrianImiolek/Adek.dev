@@ -118,7 +118,7 @@ export default function HomePage() {
   return (
     <main id="main">
       <section className="hero md:pt-20 md:pb-20">
-        <div className="hero-content wrapper grid grid-cols-1 md:grid-cols-2 md:gap-10">
+        <div className="hero-content wrapper grid grid-cols-1 lg:grid-cols-2 md:gap-10">
           <div className="flex flex-col">
             <HeroTitle
               textAccent="Więcej klientów"
@@ -134,7 +134,7 @@ export default function HomePage() {
               <GreenButton
                 link="/kontakt"
                 className="hero-button"
-                text="Umów się na konsultacje"
+                text="Umów się na konsultację"
                 internal={true}
               />
               <DarkBlackButton
@@ -145,7 +145,7 @@ export default function HomePage() {
               />
             </div>
           </div>
-          <div className="hidden items-center justify-center pt-2 pb-2 md:flex">
+          <div className="hidden items-center justify-center pt-2 pb-2 lg:flex">
             <CodeCard />
           </div>
         </div>
@@ -171,7 +171,7 @@ export default function HomePage() {
                 marki. Niezależnie od tego, czy zaczynasz od zera, czy chcesz ulepszyć istniejącą stronę,
                 wspólnie znajdziemy rozwiązanie dopasowane do Ciebie."
         />
-        <div className="uslugi-cards-container grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
+        <ul className="uslugi-cards-container grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
           {uslugi.map(
             ({
               id,
@@ -183,20 +183,21 @@ export default function HomePage() {
               cardBtnClass,
               project,
             }) => (
-              <Card
-                key={id}
-                cardTitle={cardTitle}
-                cardImg={cardImg}
-                cardImgAlt=""
-                cardText={cardText}
-                cardBtnText={cardBtnText}
-                cardBtnLink={cardBtnLink}
-                cardBtnClass={cardBtnClass}
-                isProject={project}
-              />
+              <li key={id}>
+                <Card
+                  cardTitle={cardTitle}
+                  cardImg={cardImg}
+                  cardImgAlt=""
+                  cardText={cardText}
+                  cardBtnText={cardBtnText}
+                  cardBtnLink={cardBtnLink}
+                  cardBtnClass={cardBtnClass}
+                  isProject={project}
+                />
+              </li>
             )
           )}
-        </div>
+        </ul>
       </Section>
       <Section className="cennik">
         <SectionTitle text1="Cennik" text2="Nie kupujesz kota w worku - wiesz za co płacisz" />

@@ -3,6 +3,9 @@ import { Space_Grotesk, Inter } from 'next/font/google';
 import './globals.css';
 import Nav from './components/sections/Nav';
 import Footer from './components/sections/Footer';
+import JsonLd from './components/JsonLd';
+import { businessSchema } from './lib/schema';
+
 
 const space_grotesk = Space_Grotesk({
   subsets: ['latin', 'latin-ext'],

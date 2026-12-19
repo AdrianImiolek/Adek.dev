@@ -5,6 +5,8 @@ import SectionTitle from '@/app/components/ui/SectionTitle';
 import Services from '@/app/components/uslugi/Services';
 import { faqData, heroData } from './data';
 import type { Metadata } from 'next';
+import JsonLd from '@/app/components/JsonLd';
+import { faqSchema } from '@/app/lib/schema';
 
 export const metadata: Metadata = {
   title: 'Usługi',
@@ -16,6 +18,7 @@ export const metadata: Metadata = {
 export default function Uslugi() {
   return (
     <main id="main">
+      <JsonLd data={faqSchema(faqData)} />
       <HeroSubPage
         textAccent={heroData.heroTitle.textAccent}
         textPlain={heroData.heroTitle.textPlain}

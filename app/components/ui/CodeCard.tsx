@@ -152,10 +152,13 @@ export default function CodeCard() {
   };
 
   return (
-    <div
+    <figure
       className="border-main/30 bg-black-light animate-glow w-full max-w-130 rotate-1 overflow-hidden rounded-2xl border font-mono text-sm motion-reduce:animate-none"
-      onMouseEnter={togglePlay}
-      onMouseLeave={togglePlay}
+      onMouseEnter={() => setAutoPlay(false)}
+      onMouseLeave={() => setAutoPlay(true)}
+      onBlur={togglePlay}
+      onFocus={togglePlay}
+      aria-label="Dekoracyjny element - przedstawia pliki html,css i js"
     >
       {/* Title bar */}
       <div className="bg-black-dark flex items-center">
@@ -190,9 +193,9 @@ export default function CodeCard() {
         {files[active].lines.map((line, i) => (
           <div key={i}>
             {line.map(([text, cls], j) => (
-              <span key={j} className={cls}>
+              <code key={j} className={cls}>
                 {text}
-              </span>
+              </code>
             ))}
           </div>
         ))}
@@ -200,8 +203,8 @@ export default function CodeCard() {
 
       {/* Status bar */}
       <div className="border-black-dark bg-black-dark/40 text-main flex items-center justify-end gap-3 border-t px-6 py-4">
-        {autoPlay ? <Play /> : <Pause />}
+        {autoPlay ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
       </div>
-    </div>
+    </figure>
   );
 }

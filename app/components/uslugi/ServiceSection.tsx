@@ -28,7 +28,7 @@ export default function ServiceSection({
       <ul className="grid p-5 grid-cols-1 md:grid-cols-2">
         {servicePerks.map((perk, id) => (
           <li key={id} className="flex items-center text-xl p-2">
-            <Check className="text-main mr-2" removePadding />
+            <Check className="text-main mr-2" removePadding aria-hidden="true" />
             {perk}
           </li>
         ))}
