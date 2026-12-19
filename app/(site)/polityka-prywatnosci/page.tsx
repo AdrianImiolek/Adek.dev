@@ -13,7 +13,7 @@ const ADMIN = {
   email: 'contact@adek.dev',
 };
 
-const UPDATED_AT = '14-12-2026';
+const UPDATED_AT = '2026-12-14';
 
 const sections = [
   {
@@ -144,7 +144,7 @@ export default function PrivacyPolicyPage() {
   return (
     <main id="main" className="mx-auto max-w-3xl px-4 py-20 text-white">
       <h1 className="text-4xl font-bold">Polityka prywatności</h1>
-      <p className="mt-2 text-sm text-white/60">Ostatnia aktualizacja: <time dateTime={UPDATED_AT}>{UPDATED_AT}</time></p>
+      <p className="mt-2 text-sm text-white/60">Ostatnia aktualizacja: <time dateTime={UPDATED_AT}>14-12-2026</time></p>
 
       <div className="mt-10 space-y-10">
         {sections.map(({ title, content }) => (

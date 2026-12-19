@@ -6,7 +6,6 @@ import Footer from './components/sections/Footer';
 import JsonLd from './components/JsonLd';
 import { businessSchema } from './lib/schema';
 
-
 const space_grotesk = Space_Grotesk({
   subsets: ['latin', 'latin-ext'],
   variable: '--font-space-grotesk',
@@ -40,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       data-scroll-behavior="smooth"
     >
       <body className="flex min-h-full flex-col">
+        <JsonLd data={businessSchema} />
         <a
           href="#main"
           className="bg-main text-black-dark sr-only z-50 rounded-xl px-4 py-2 font-bold focus:not-sr-only focus:fixed focus:top-2 focus:left-2"

@@ -82,7 +82,7 @@ export default function ContactForm() {
           name="phone"
           type="tel"
           autoComplete="tel"
-          maxLength={9}
+          maxLength={20}
           disabled={sending}
           className={inputClass}
           placeholder="435778291"
@@ -101,16 +101,6 @@ export default function ContactForm() {
           className={`${inputClass} resize-y`}
         />
       </label>
-
-      {/* Honeypot: hidden from people, bots fill it in */}
-      <input
-        name="website"
-        type="text"
-        tabIndex={-1}
-        autoComplete="off"
-        aria-hidden="true"
-        className="hidden"
-      />
       <div aria-hidden="true" className="sr-only">
         <label>
           Nie wypełniaj tego pola

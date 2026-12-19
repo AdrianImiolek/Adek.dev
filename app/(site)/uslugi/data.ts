@@ -23,7 +23,7 @@ export const faqData = [
   {
     id: 4,
     faqQuestion: 'Jak długo trwa realizacja projektu?',
-    faqAnswer: 'Czas realizacji zależy od wielkości strony, liczby funkcjonalności i stopnia skomplikowania projektu. Znaczenia ma również dostępność materiałów potrzebnych do jej przygotowania. Po omówieniu Twoich potrzeb określę przewidywany czas realizacji, abyśmy moboje wiedzieli czego się spodziewać. Średni czas realizacji wynosi około 2 tygodnie.',
+    faqAnswer: 'Czas realizacji zależy od wielkości strony, liczby funkcjonalności i stopnia skomplikowania projektu. Znaczenia ma również dostępność materiałów potrzebnych do jej przygotowania. Po omówieniu Twoich potrzeb określę przewidywany czas realizacji, abyśmy oboje wiedzieli czego się spodziewać. Średni czas realizacji wynosi około od 1 - 2 tygodni.',
   },
   {
     id: 5,

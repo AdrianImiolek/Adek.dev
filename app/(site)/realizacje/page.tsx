@@ -1,11 +1,6 @@
 import type { Metadata } from 'next';
 import HeroSubPage from '@/app/components/sections/HeroSubPage';
 import { heroData,projectData } from './data';
-import Click2Escape from '@/assets/imgs/C2E.webp';
-import WillowAndOak from '@/assets/imgs/Willow&Oak.webp';
-import Springfield from '@/assets/imgs/Springfield.webp';
-import Kawusia from '@/assets/imgs/Kawusia.webp';
-import PlantDatabase from '@/assets/imgs/PlantDatabase.webp';
 import Text from '@/app/components/ui/Text';
 import Section from '@/app/components/ui/Section';
 import SectionTitle from '@/app/components/ui/SectionTitle';

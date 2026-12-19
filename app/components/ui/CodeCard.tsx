@@ -147,17 +147,14 @@ export default function CodeCard() {
     setActive(i);
   };
 
-  const togglePlay = () => {
-    setAutoPlay(!autoPlay);
-  };
 
   return (
     <figure
       className="border-main/30 bg-black-light animate-glow w-full max-w-130 rotate-1 overflow-hidden rounded-2xl border font-mono text-sm motion-reduce:animate-none"
       onMouseEnter={() => setAutoPlay(false)}
       onMouseLeave={() => setAutoPlay(true)}
-      onBlur={togglePlay}
-      onFocus={togglePlay}
+      onBlur={() => setAutoPlay(true)}
+      onFocus={() => setAutoPlay(false)}
       aria-label="Dekoracyjny element - przedstawia pliki html,css i js"
     >
       {/* Title bar */}

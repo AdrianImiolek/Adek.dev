@@ -1,38 +1,49 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+const str = (v: unknown) => (typeof v === 'string' ? v : '');
 
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(req: Request) {
-  const body = await req.json().catch(() => null);
-  if (!body) {
-    return NextResponse.json({ error: "Nieprawidłowe dane." }, { status: 400 });
+  const raw: unknown = await req.json().catch(() => null);
+  if (!raw || typeof raw !== 'object') {
+    return NextResponse.json({ error: 'Nieprawidłowe dane.' }, { status: 400 });
+  }
+  const b = raw as Record<string, unknown>;
+
+  // Honeypot wypełniony = bot. Udajemy sukces.
+  if (str(b.fax_number)) {
+    console.warn('Contact: honeypot');
+    return NextResponse.json({ ok: true });
   }
 
-  const { name, email, phone, message, website, consent } = body as Record<string, string>;
+  // Pułapka czasowa: brak pola = wysyłka z pominięciem formularza
+  const elapsed = b.elapsed;
+  if (typeof elapsed !== 'number') return NextResponse.json({ ok: true });
+  if (elapsed < 3000) {
+    return NextResponse.json({ error: 'Spróbuj ponownie za chwilę.' }, { status: 429 });
+  }
 
-  // Honeypot filled in = bot. Pretend success.
-  if (website) return NextResponse.json({ ok: true });
-
-  // Checkbox zgody wysyłany jest przez FormData jako "on"
-  if (!consent) {
+  if (!b.consent) {
     return NextResponse.json(
-      { error: "Wymagana zgoda na przetwarzanie danych osobowych." },
+      { error: 'Wymagana zgoda na przetwarzanie danych osobowych.' },
       { status: 400 },
     );
   }
+
+  const name = str(b.name).trim();
+  const email = str(b.email).trim();
+  const phone = str(b.phone).trim();
+  const message = str(b.message).trim();
 
   if (
-    !name?.trim() || name.length > 100 ||
-    !EMAIL_RE.test(email ?? "") || email.length > 200 ||
-    !message?.trim() || message.trim().length < 10 || message.length > 5000 ||
-    (phone && phone.length > 30)
+    !name || name.length > 100 ||
+    !EMAIL_RE.test(email) || email.length > 200 ||
+    message.length < 10 || message.length > 5000 ||
+    phone.length > 30
   ) {
-    return NextResponse.json(
-      { error: "Sprawdź poprawność wypełnionych pól." },
-      { status: 400 },
-    );
+    return NextResponse.json({ error: 'Sprawdź poprawność wypełnionych pól.' }, { status: 400 });
   }
 
   const port = Number(process.env.SMTP_PORT ?? 465);
