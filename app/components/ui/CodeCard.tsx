@@ -131,48 +131,47 @@ const files: { name: string; lines: Token[][] }[] = [
 
 export default function CodeCard() {
   const [active, setActive] = useState(0);
-  const [autoPlay, setAutoPlay] = useState(true);
+  const [userPaused, setUserPaused] = useState(false); // przycisk wstrzymania
+  const [interacting, setInteracting] = useState(false); // mysz lub fokus w karcie
+  const running = !userPaused && !interacting;
 
   useEffect(() => {
-    if (!autoPlay) return;
+    if (!running) return;
 
     const id = setInterval(() => {
       setActive((i) => (i + 1) % files.length);
     }, ROTATE_MS);
 
     return () => clearInterval(id);
-  }, [autoPlay]);
-
-  const handleSelect = (i: number) => {
-    setActive(i);
-  };
-
+  }, [running]);
 
   return (
     <figure
+      aria-label="Dekoracyjny element - przedstawia pliki html, css i js"
       className="border-main/30 bg-black-light animate-glow w-full max-w-130 rotate-1 overflow-hidden rounded-2xl border font-mono text-sm motion-reduce:animate-none"
-      onMouseEnter={() => setAutoPlay(false)}
-      onMouseLeave={() => setAutoPlay(true)}
-      onBlur={() => setAutoPlay(true)}
-      onFocus={() => setAutoPlay(false)}
-      aria-label="Dekoracyjny element - przedstawia pliki html,css i js"
+      onMouseEnter={() => setInteracting(true)}
+      onMouseLeave={() => setInteracting(false)}
+      onFocus={() => setInteracting(true)}
+      onBlur={() => setInteracting(false)}
     >
       {/* Title bar */}
       <div className="bg-black-dark flex items-center">
-        <div className="flex gap-2 px-5">
+        <div className="flex gap-2 px-5" aria-hidden="true">
           <span className="bg-gray/20 size-2.5 rounded-full" />
           <span className="bg-gray/20 size-2.5 rounded-full" />
           <span className="bg-gray/20 size-2.5 rounded-full" />
         </div>
 
-        <div className="flex" role="tablist">
+        <div className="flex" role="tablist" aria-label="Pliki przykładu">
           {files.map((file, i) => (
             <button
               key={file.name}
+              id={`code-tab-${i}`}
               type="button"
               role="tab"
               aria-selected={i === active}
-              onClick={() => handleSelect(i)}
+              aria-controls="code-panel"
+              onClick={() => setActive(i)}
               className={`cursor-pointer border-b-2 px-5 py-3.5 transition-colors ${
                 i === active
                   ? 'border-main text-main'
@@ -186,21 +185,38 @@ export default function CodeCard() {
       </div>
 
       {/* Code */}
-      <pre className="min-h-86 px-6 py-7 leading-8 whitespace-pre">
-        {files[active].lines.map((line, i) => (
-          <div key={i}>
-            {line.map(([text, cls], j) => (
-              <code key={j} className={cls}>
-                {text}
-              </code>
-            ))}
-          </div>
-        ))}
+      <pre
+        id="code-panel"
+        role="tabpanel"
+        aria-labelledby={`code-tab-${active}`}
+        tabIndex={0}
+        className="min-h-86 px-6 py-7 leading-8 whitespace-pre"
+      >
+        <code>
+          {files[active].lines.map((line, i) => (
+            <span key={i} className="block">
+              {line.map(([text, cls], j) => (
+                <span key={j} className={cls}>
+                  {text}
+                </span>
+              ))}
+            </span>
+          ))}
+        </code>
       </pre>
 
       {/* Status bar */}
       <div className="border-black-dark bg-black-dark/40 text-main flex items-center justify-end gap-3 border-t px-6 py-4">
-        {autoPlay ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+        <button
+          type="button"
+          onClick={() => setUserPaused((p) => !p)}
+          aria-label={
+            userPaused ? 'Wznów automatyczną zmianę plików' : 'Wstrzymaj automatyczną zmianę plików'
+          }
+          className="cursor-pointer"
+        >
+          {userPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+        </button>
       </div>
     </figure>
   );

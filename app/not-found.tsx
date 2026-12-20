@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import GreenButton from './components/ui/GreenButton';
 
 export default function NotFound() {
