@@ -2,7 +2,7 @@ import FAQ from '@/app/components/sections/FAQ';
 import HeroSubPage from '@/app/components/sections/HeroSubPage';
 import Section from '@/app/components/ui/Section';
 import SectionTitle from '@/app/components/ui/SectionTitle';
-import Services from '@/app/components/uslugi/Services';
+import Services from '@/app/components/sections/Services';
 import { faqData, heroData } from './data';
 import type { Metadata } from 'next';
 import JsonLd from '@/app/components/JsonLd';

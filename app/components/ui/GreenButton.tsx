@@ -33,7 +33,7 @@ export default function GreenButton({
       aria-label={ariaLabel}
       className={`${className} bg-main text-black-dark hover:shadow-main/30 relative rounded-2xl p-4 font-bold transition-all duration-300 hover:-translate-y-2 hover:shadow-lg`}
     >
-      {text} {srText && <span className="sr-only"> {srText}</span>}
+      {text} {srText && <span className="sr-only">{srText}</span>}
     </Link>
   ) : (
     <a
@@ -43,7 +43,7 @@ export default function GreenButton({
       className={`${className} bg-main text-black-dark hover:shadow-main/30 relative rounded-2xl p-4 font-bold transition-all duration-300 hover:-translate-y-2 hover:shadow-lg`}
       href={link}
     >
-      {text}
+      {text} {srText && <span className="sr-only">{srText}</span>}
     </a>
   );
 }
