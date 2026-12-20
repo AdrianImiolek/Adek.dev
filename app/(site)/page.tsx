@@ -67,7 +67,7 @@ export default function HomePage() {
       id: 1,
       title: 'Basic',
       description: 'Prosta strona na dobry początek',
-      price: packagePrice.basicPrice,
+      price: `Od ${packagePrice.basicPrice}`,
       perks: [
         'Strona typu one-page',
         'Responsywność na telefonach i komputerach',
@@ -83,7 +83,7 @@ export default function HomePage() {
       id: 2,
       title: 'Standard',
       description: 'Więcej miejsca na Twoją ofertę',
-      price: packagePrice.standardPrice,
+      price: `Od ${packagePrice.standardPrice}`,
       perks: [
         'Strona z kilkoma podstronami',
         'Wygląd dopasowany do charakteru marki',
