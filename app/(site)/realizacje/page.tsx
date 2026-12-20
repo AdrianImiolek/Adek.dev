@@ -28,7 +28,7 @@ export default function Realizacje() {
             <SectionTitle text1="Realizacje" text2="Stworzone od serca dla Twoich potrzeb" />
             <Text text="Za każdą stroną stoi pomysł i cel, który chcę pomóc zrealizować. W tej sekcji znajdziesz moje dotychczasowe projekty - każdy z własnym charakterem i rozwiązaniami dopasowanymi do jego potrzeb. To tutaj najlepiej zobaczysz, jak pracuję i co mogę stworzyć."/>
       
-            <div className="uslugi-cards-container grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
+            <ul role="lsit" className="uslugi-cards-container grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
               {projectData.map(
                 ({
                   id,
@@ -56,7 +56,7 @@ export default function Realizacje() {
                   />
                 )
               )}
-            </div>
+            </ul>
           </Section>
     </main>
   );

@@ -20,14 +20,14 @@ export default function PriceCard({
   buttonLink,
 }: Props) {
   return (
-    <div
+    <li
       className={`card bg-black-light relative row-span-4 grid grid-rows-subgrid gap-y-0 rounded-2xl border p-6 ${
         recommended ? 'border-main shadow-lg' : 'border-main/30'
       }`}
     >
       {recommended && (
         <span className="bg-main absolute -top-3 left-1/2 -translate-x-1/2 rounded-full px-3 py-1 text-xs font-bold text-black">
-          Polecany
+          Polecany<span className="sr-only"> pakiet</span>
         </span>
       )}
 
@@ -56,6 +56,6 @@ export default function PriceCard({
       <div className="flex justify-center">
         <GreenButton text={buttonText} link={buttonLink} internal={true}/>
       </div>
-    </div>
+    </li>
   );
 }

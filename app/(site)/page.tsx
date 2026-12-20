@@ -118,7 +118,7 @@ export default function HomePage() {
   return (
     <main id="main">
       <section className="hero md:pt-20 md:pb-20">
-        <div className="hero-content wrapper grid grid-cols-1 lg:grid-cols-2 md:gap-10">
+        <div className="hero-content wrapper grid grid-cols-1 md:gap-10 lg:grid-cols-2">
           <div className="flex flex-col">
             <HeroTitle
               textAccent="Więcej klientów"
@@ -171,7 +171,7 @@ export default function HomePage() {
                 marki. Niezależnie od tego, czy zaczynasz od zera, czy chcesz ulepszyć istniejącą stronę,
                 wspólnie znajdziemy rozwiązanie dopasowane do Ciebie."
         />
-        <ul className="uslugi-cards-container grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
+        <ul role="list" className="uslugi-cards-container grid grid-cols-1 gap-5 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
           {uslugi.map(
             ({
               id,
@@ -183,18 +183,17 @@ export default function HomePage() {
               cardBtnClass,
               project,
             }) => (
-              <li key={id}>
-                <Card
-                  cardTitle={cardTitle}
-                  cardImg={cardImg}
-                  cardImgAlt=""
-                  cardText={cardText}
-                  cardBtnText={cardBtnText}
-                  cardBtnLink={cardBtnLink}
-                  cardBtnClass={cardBtnClass}
-                  isProject={project}
-                />
-              </li>
+              <Card
+                key={id}
+                cardTitle={cardTitle}
+                cardImg={cardImg}
+                cardImgAlt=""
+                cardText={cardText}
+                cardBtnText={cardBtnText}
+                cardBtnLink={cardBtnLink}
+                cardBtnClass={cardBtnClass}
+                isProject={project}
+              />
             )
           )}
         </ul>
@@ -208,7 +207,7 @@ export default function HomePage() {
               kosztów i nieprzyjemnych niespodzianek."
         />
         <div className="priced-card-container">
-          <div className="grid gap-x-6 gap-y-10 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
+          <ul role="list" className="grid gap-x-6 gap-y-10 pt-5 md:grid-cols-2 md:pt-10 lg:grid-cols-3">
             {cennik.map(
               ({ id, title, description, price, perks, recommended, buttonText, buttonLink }) => (
                 <PriceCard
@@ -223,7 +222,7 @@ export default function HomePage() {
                 />
               )
             )}
-          </div>
+          </ul>
         </div>
       </Section>
       <Section className="bg-black-light">
