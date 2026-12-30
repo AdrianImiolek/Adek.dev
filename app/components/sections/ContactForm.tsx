@@ -6,7 +6,7 @@ import GreenButton from '../ui/GreenButton';
 type Status = 'idle' | 'sending' | 'success' | 'error';
 
 const inputClass =
-  'w-full rounded-xl border border-main/20 bg-black-dark px-4 py-3 text-white placeholder:text-gray/60 outline-none transition-colors focus:border-main disabled:opacity-60';
+  'w-full rounded-xl border-style bg-black-dark px-4 py-3 text-white placeholder:text-gray/60 outline-none transition-colors focus:border-main disabled:opacity-60';
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>('idle');
@@ -53,7 +53,7 @@ export default function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="border-main/30 bg-black-light flex flex-col justify-between rounded-3xl border p-6 md:p-8"
+      className="border-style bg-black-light flex flex-col justify-between rounded-3xl p-6 md:p-8"
       aria-label="Formularz kontaktowy"
     >
       <div className="grid gap-5 md:grid-cols-2">

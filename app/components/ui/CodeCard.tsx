@@ -148,7 +148,7 @@ export default function CodeCard() {
   return (
     <figure
       aria-label="Dekoracyjny element - przedstawia pliki html, css i js"
-      className="border-main/30 bg-black-light animate-glow w-full max-w-130 rotate-1 overflow-hidden rounded-2xl border font-mono text-sm motion-reduce:animate-none"
+      className="border-style bg-black-light animate-glow w-full max-w-130 rotate-1 overflow-hidden rounded-2xl font-mono text-sm motion-reduce:animate-none"
       onMouseEnter={() => setInteracting(true)}
       onMouseLeave={() => setInteracting(false)}
       onFocus={() => setInteracting(true)}

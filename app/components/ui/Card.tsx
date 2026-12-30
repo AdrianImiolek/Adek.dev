@@ -26,7 +26,7 @@ export default function Card({
   isProject,
 }: Props) {
   return (
-    <li className="card border-main/30 bg-black-light row-span-5 grid grid-rows-subgrid gap-y-0 rounded-2xl border p-4">
+    <li className="card border-style bg-black-light row-span-5 grid grid-rows-subgrid gap-y-0 rounded-2xl  p-4">
       {isProject ? (
         <h3 className="pt-3 pb-3 text-center text-2xl font-bold">
           {isCommercial ? `Projekt komercyjny: ${cardTitle}` : `Projekt własny: ${cardTitle}`}

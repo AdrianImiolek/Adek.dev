@@ -35,7 +35,7 @@ export default function CennikPage() {
         <ol className="mt-8 grid gap-4 md:grid-cols-3">
           {paymentData.map(({ stepTitle, stepDescription }, index) => (
             <li key={stepTitle} className="border-main/20 bg-black-light rounded-2xl border p-6">
-              <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-lime-300 font-bold text-black">
+              <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-main font-bold text-black">
                 {index + 1}
               </span>
               <TitleH3 text={stepTitle} />
@@ -82,7 +82,7 @@ export default function CennikPage() {
               >
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute -top-10 -left-2 text-[8rem] leading-none font-black text-transparent select-none [-webkit-text-stroke:1px_rgba(190,242,100,0.25)]"
+                  className="pointer-events-none absolute -top-10 -left-2 text-[8rem] leading-none font-black text-transparent select-none [-webkit-text-stroke:1px_color-mix(in_srgb,var(--color-main)_25%,transparent)]"
                 >
                   {String(index + 1).padStart(2, '0')}
                 </span>
@@ -100,7 +100,7 @@ export default function CennikPage() {
                   <dl className="mt-8 grid grid-cols-2 gap-4 border-t border-lime-900/40 pt-6">
                     <div>
                       <dt className="text-sm tracking-wide text-white/60 uppercase">Cena</dt>
-                      <dd className="mt-1 text-2xl font-bold text-lime-300">{price}</dd>
+                      <dd className="mt-1 text-2xl font-bold text-main">{price}</dd>
                     </div>
                     <div>
                       <dt className="text-sm tracking-wide text-white/60 uppercase">
@@ -127,7 +127,7 @@ export default function CennikPage() {
                     >
                       <span
                         aria-hidden="true"
-                        className="mb-3 flex h-9 w-9 items-center justify-center rounded-full bg-lime-300/10 text-lime-300 transition group-hover:bg-lime-300 group-hover:text-black"
+                        className="mb-3 flex h-9 w-9 items-center justify-center rounded-full bg-main/10 text-main transition group-hover:bg-main group-hover:text-black"
                       >
                         ✓
                       </span>

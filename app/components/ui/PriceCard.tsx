@@ -22,7 +22,7 @@ export default function PriceCard({
   return (
     <li
       className={`card bg-black-light relative row-span-4 grid grid-rows-subgrid gap-y-0 rounded-2xl border p-6 ${
-        recommended ? 'border-main shadow-lg' : 'border-main/30'
+        recommended ? 'border-main shadow-lg' : 'border-style'
       }`}
     >
       {recommended && (
