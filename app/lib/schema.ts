@@ -19,7 +19,7 @@ export const personSchema = {
   jobTitle: 'Webdeveloper',
   worksFor: { '@type': 'Organization', name: 'Adek.dev', url: 'https://adek.dev' },
   email: 'contact@adek.dev',
-  sameAs: ['https://github.com/AdrianImiolek' /* , 'https://www.linkedin.com/in/…' */],
+  sameAs: ['https://github.com/AdrianImiolek','https://www.linkedin.com/in/adrian-imiolek/','https://www.instagram.com/adek.dev/','https://www.facebook.com/profile.php?id=61598243732783'],
   knowsAbout: ['Tworzenie stron internetowych', 'Next.js', 'React', 'TypeScript', 'SEO'],
 };
 

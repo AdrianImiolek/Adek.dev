@@ -1,6 +1,5 @@
 import portrait from '@/assets/imgs/AdrianImiolek.jpg';
-import heroImg from '@/assets/imgs/kontakt.jpg'; // tymczasowo, podmień na własne tło
-
+import heroImg from '@/assets/imgs/hero-wide.png'
 export const heroData = {
   heroTitle: {
     textAccent: 'Adrian Imiołek,',
@@ -43,4 +42,4 @@ export const principles = [
   },
 ];
 
-export const techStack = ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'SEO', 'Dostępność (WCAG)'];
+export const techStack = ['Next.js', 'React.js', 'TypeScript', 'Tailwind CSS', 'SEO','HTML','CSS','Sass/SCSS','CSS modules','Bun.js','Node.js','JavaScript','Vite','Gulp','Taiga','Forgejo'];

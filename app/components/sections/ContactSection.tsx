@@ -1,7 +1,7 @@
 import ContactForm from './ContactForm';
 import Section from '../ui/Section';
 import SectionTitle from '../ui/SectionTitle';
-import { Phone, Envelope, Facebook } from '@boxicons/react';
+import { Phone, Envelope, Facebook, Linkedin, Instagram } from '@boxicons/react';
 import Text from '../ui/Text';
 
 const contacts = [
@@ -22,9 +22,23 @@ const contacts = [
   {
     id: 3,
     icon: <Facebook aria-hidden="true" />,
-    label: 'Social media',
-    link: 'https://facebook.com/adekdev',
+    label: 'Facebook',
+    link: 'https://www.facebook.com/profile.php?id=61598243732783',
     linkContent: 'facebook.com/adekdev',
+  },
+  {
+    id: 4,
+    icon: <Linkedin aria-hidden="true" />,
+    label: 'LinkedIn',
+    link: 'https://www.linkedin.com/in/adrian-imiolek/',
+    linkContent: 'linkedin.com/in/adrian-imiolek',
+  },
+  {
+    id: 5,
+    icon: <Instagram aria-hidden="true" />,
+    label: 'Social media',
+    link: 'https://www.instagram.com/adek.dev/',
+    linkContent: 'instagram.com/adek.dev',
   },
 ];
 
