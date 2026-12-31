@@ -17,8 +17,39 @@ export default function Nav() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const closeMenu = () => setIsMenuOpen(false);
   const pathname = usePathname();
-
+  const [isHidden, setIsHidden] = useState(false);
   const toggleMenu = () => setIsMenuOpen((open) => !open);
+
+  useEffect(() => {
+    const TOP_OFFSET = 80; // powyżej tej wartości pasek jest zawsze widoczny
+    const THRESHOLD = 8; // minimalny ruch (px), żeby reagować na kierunek
+    let lastY = window.scrollY;
+    let ticking = false;
+
+    const update = () => {
+      const y = window.scrollY;
+      const delta = y - lastY;
+
+      if (y <= TOP_OFFSET) {
+        setIsHidden(false);
+        lastY = y;
+      } else if (Math.abs(delta) > THRESHOLD) {
+        setIsHidden(delta > 0);
+        lastY = y;
+      }
+      ticking = false;
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     document.body.style.overflow = isMenuOpen ? 'hidden' : '';
@@ -35,7 +66,12 @@ export default function Nav() {
   }, [isMenuOpen]);
 
   return (
-    <header className="nav shadow-main bg-black-dark sticky top-0 z-1 shadow-md">
+    <header
+      onFocusCapture={() => setIsHidden(false)}
+      className={`nav shadow-main bg-black-dark sticky top-0 z-1 transition-transform duration-300 motion-reduce:transition-none ${
+        isHidden && !isMenuOpen ? '-translate-y-full' : 'shadow-md'
+      }`}
+    >
       <nav className="flex items-center justify-between p-2" aria-label="Główna nawigacja">
         <Link href="/" className="p-5">
           <Image

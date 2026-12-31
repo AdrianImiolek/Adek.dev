@@ -39,7 +39,7 @@ export default function ContactSection() {
           <Text text="Masz pomysł na stronę, ale nie wiesz, od czego zacząć? Napisz do mnie i porozmawiamy o Twoich potrzebach, wspólnie uporządkujemy pomysły i zastanowimy się, co najlepiej sprawdzi się w Twojej firmie." />
 
           <address className="not-italic">
-            <ul className="divide-main/15 border-style mt-10 divide-y border-y">
+            <ul className="divide-main/15 border-main/20 mt-10 divide-y border-y">
               {contacts.map(({ id, icon, label, link, linkContent }) => (
                 <li key={id}>
                   <a

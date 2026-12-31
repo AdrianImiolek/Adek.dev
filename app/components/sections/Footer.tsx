@@ -1,5 +1,7 @@
 'use cache';
+
 import Link from 'next/link';
+
 
 const links = [
   { label: 'Strona główna', href: '/' },
@@ -10,6 +12,7 @@ const links = [
 ];
 
 export default async function Footer() {
+
   return (
     <footer className="footer border-main/30 border-t">
       <div className="wrapper grid gap-8 py-10 md:grid-cols-3">

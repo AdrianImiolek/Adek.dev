@@ -34,7 +34,7 @@ export default function PriceCard({
       {/* Row 1: header */}
       <div className="pb-4 text-center">
         <h3 className="pb-2 text-2xl font-bold">{title}</h3>
-        <p className="text-sm opacity-80">{description}</p>
+        <p className="opacity-80">{description}</p>
       </div>
 
       {/* Row 2: price */}

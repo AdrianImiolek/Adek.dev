@@ -1,3 +1,4 @@
+'use client';
 import { CaretRight } from '@boxicons/react';
 import Text from '../ui/Text';
 
@@ -17,7 +18,16 @@ export default function FAQ({ question, answer }: Props) {
         />
         <h3>{question}</h3>
       </summary>
-      <Text text={answer} className="pt-2 pl-4 md:pl-10" />
+      <div
+        className="cursor-pointer"
+        onClick={(e) => {
+          // nie zamykaj, jeśli ktoś właśnie zaznacza tekst do skopiowania
+          if (window.getSelection()?.toString()) return;
+          e.currentTarget.closest('details')?.removeAttribute('open');
+        }}
+      >
+        <Text text={answer} className="pt-2 pl-4 md:pl-10" />
+      </div>
     </details>
   );
 }
