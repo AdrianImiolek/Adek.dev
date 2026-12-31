@@ -69,7 +69,7 @@ export async function POST(req: Request) {
 
   try {
     await transporter.sendMail({
-      from: `"Formularz ze strony Adek.dev" <${process.env.SMTP_USER}>`,
+      from: `"[KLIENT] Wiadomość ze strony ADEK.DEV" <${process.env.SMTP_USER}>`,
       to: process.env.CONTACT_TO ?? process.env.SMTP_USER,
       replyTo: `"${name.replace(/["\r\n]/g, "")}" <${email}>`,
       subject: `Nowe zapytanie od ${name.replace(/[\r\n]/g, " ")}`,
