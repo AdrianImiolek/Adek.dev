@@ -30,6 +30,8 @@ export const metadata: Metadata = {
     siteName: 'Adek.dev',
   },
   twitter: { card: 'summary_large_image' },
+  authors: [{ name: 'Adrian Imiolek', url: 'https://adek.dev/o-mnie' }],
+  creator: 'Adrian Imiolek',
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {

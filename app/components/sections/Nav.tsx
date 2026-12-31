@@ -7,6 +7,7 @@ import Image from 'next/image';
 import Logo from '@/assets/imgs/logo.png';
 
 const links = [
+  { id: 1, text: 'O mnie', link: '/o-mnie' },
   { id: 2, text: 'Usługi', link: '/uslugi' },
   { id: 3, text: 'Realizacje', link: '/realizacje' },
   { id: 4, text: 'Cennik', link: '/cennik' },

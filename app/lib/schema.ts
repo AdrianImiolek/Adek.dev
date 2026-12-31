@@ -11,6 +11,18 @@ export const businessSchema = {
   telephone: "(+48) 729 339 772"
 };
 
+export const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Adrian Imiolek',
+  url: 'https://adek.dev/o-mnie',
+  jobTitle: 'Webdeveloper',
+  worksFor: { '@type': 'Organization', name: 'Adek.dev', url: 'https://adek.dev' },
+  email: 'contact@adek.dev',
+  sameAs: ['https://github.com/AdrianImiolek' /* , 'https://www.linkedin.com/in/…' */],
+  knowsAbout: ['Tworzenie stron internetowych', 'Next.js', 'React', 'TypeScript', 'SEO'],
+};
+
 export function faqSchema(items: { faqQuestion: string; faqAnswer: string }[]) {
   return {
     '@context': 'https://schema.org',

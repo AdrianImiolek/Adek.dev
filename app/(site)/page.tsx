@@ -123,7 +123,7 @@ export default function HomePage() {
             <HeroTitle
               textAccent="Więcej klientów"
               textPlain="dzięki stronie, która"
-              textAccent2="pracuje za Ciebie"
+              textAccent2="pracuje dla Ciebie"
             />
             <HeroText
               text=" Nie musisz znać się na technologii, żeby mieć profesjonalną stronę internetową. Pomogę
@@ -150,19 +150,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <Section className="o-nas">
-        <SectionTitle text1="O nas" text2="Twój Pomysł. Moje Zaangażowanie" />
-        <Text
-          text="Tworzę strony internetowe, które pomagają markom pokazać, kim są i co mają do zaoferowania.
-              Lubię proces tworzenia od podstaw - od pierwszego pomysłu, przez projektowanie wyglądu, aż
-              po dopracowanie detali i charakteru marki. Stawiam na indywidualne podejście, przemyślane
-              rozwiązania i dobrą komunikację. Dziś stronę można stworzyć na wiele sposobów, również z
-              pomocą AI, ale dobry efekt nadal wymaga pomysłu, czasu i uwagi. Ty znasz swój biznes - ja
-              pomogę Ci przełożyć go na stronę internetową. A kto mi towarzyszy w codziennej pracy? Zrazik
-              - mój koci wspólnik, który dba o to, żebym nie zapominał o przerwach i czasem odrywał wzrok
-              od ekranu."
-        />
-      </Section>
       <Section className="uslugi">
         <SectionTitle text1="Usługi" text2="W czym mogę Ci pomóc?" />
         <Text

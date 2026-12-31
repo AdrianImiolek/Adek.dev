@@ -5,6 +5,7 @@ import Link from 'next/link';
 
 const links = [
   { label: 'Strona główna', href: '/' },
+  { label: 'O mnie', href: '/o-mnie' },
   { label: 'Usługi', href: '/uslugi' },
   { label: 'Realizacje', href: '/realizacje' },
   { label: 'Cennik', href: '/cennik' },
@@ -61,7 +62,7 @@ export default async function Footer() {
       {/* Dolny pasek */}
       <div className="border-main/10 border-t">
         <div className="wrapper flex flex-col items-center justify-between gap-2 text-sm sm:flex-row">
-          <p>© {new Date().getFullYear()} Adek.dev. Wszelkie prawa zastrzeżone.</p>
+          <p>© {new Date().getFullYear()} Adek.dev, Adrian Imiołek. Wszelkie prawa zastrzeżone.</p>
           <Link href="/polityka-prywatnosci" className="hover:text-main transition-colors">
             Polityka prywatności
           </Link>
