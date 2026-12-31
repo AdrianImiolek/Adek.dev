@@ -74,6 +74,7 @@ export async function POST(req: Request) {
       replyTo: `"${name.replace(/["\r\n]/g, "")}" <${email}>`,
       subject: `Nowe zapytanie od ${name.replace(/[\r\n]/g, " ")}`,
       text: [
+        `Zgoda na przetwarzanie danych: tak (${new Date().toISOString()}, polityka z 31-12-2026)`,
         `Imię i nazwisko: ${name}`,
         `E-mail: ${email}`,
         `Telefon: ${phone || "—"}`,

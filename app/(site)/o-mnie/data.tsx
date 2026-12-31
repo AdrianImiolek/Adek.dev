@@ -19,7 +19,7 @@ export const aboutData = {
     'Nazywam się Adrian Imiołek i prowadzę Adek.dev, czyli pracownię, w której tworzę strony internetowe dla małych i średnich firm.',
     'Lubię cały proces od podstaw: od pierwszego pomysłu, przez projekt wyglądu, po dopracowanie detali i charakteru marki. Stawiam na indywidualne podejście, przemyślane rozwiązania i dobrą komunikację.',
     // TODO: dopisz 1-2 zdania o sobie: skąd jesteś, od kiedy tworzysz strony, czego się uczyłeś.
-    'Pochodzę ze stolicy Karkonoszy - Jeleniej Góry. Tworzenie stron internetowych zaczęło się u mnie od pasji, która z czasem przerodziła się w coś znacznie większego. Choć zajmuję się tym hobbystycznie, nie oznacz to, że podchodzę do swoich projektów bez zaangażowania, wręczp przeciwnie! Każda strona to dla mnie okazja do nauki, rozwijania umiejętności i tworzenia czegoś, z czego naprawdę mogę być dumny.',
+    'Pochodzę ze stolicy Karkonoszy - Jeleniej Góry. Tworzenie stron internetowych zaczęło się u mnie od pasji, która z czasem przerodziła się w coś znacznie większego. Choć zajmuję się tym hobbystycznie, nie oznacz to, że podchodzę do swoich projektów bez zaangażowania, wręcz przeciwnie! Każda strona to dla mnie okazja do nauki, rozwijania umiejętności i tworzenia czegoś, z czego naprawdę mogę być dumny.',
     'A kto mi towarzyszy w codziennej pracy? Zrazik, mój koci wspólnik, który dba o to, żebym nie zapominał o przerwach.',
   ],
 };

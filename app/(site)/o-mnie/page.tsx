@@ -11,9 +11,9 @@ import { personSchema } from '@/app/lib/schema';
 import { heroData, aboutData, principles, techStack } from './data'
 
 export const metadata: Metadata = {
-  title: 'O mnie: Adrian Imiolek, tworzenie stron internetowych',
+  title: 'O mnie: Adrian Imiołek, tworzenie stron internetowych',
   description:
-    'Adrian Imiolek, webdeveloper i twórca Adek.dev. Projektuję i buduję strony internetowe dla firm. Sprawdź, jak pracuję i jakich technologii używam.',
+    'Adrian Imiołek, webdeveloper i twórca Adek.dev. Projektuję i buduję strony internetowe dla firm. Sprawdź, jak pracuję i jakich technologii używam.',
   alternates: { canonical: '/o-mnie' },
 };
 

@@ -9,11 +9,11 @@ export const metadata: Metadata = {
 
 const ADMIN = {
   name: 'Adrian Imiołek',
-  address: '58-506 Jelenia Góra, Kiepury 65/7',
+  address: '58-506 Jelenia Góra',
   email: 'contact@adek.dev',
 };
 
-const UPDATED_AT = '2026-12-14';
+const UPDATED_AT = '2026-12-31';
 
 const sections = [
   {
@@ -64,17 +64,17 @@ const sections = [
     content: (
       <>
         <p>
-          Dane mogą być przekazywane podmiotom, z których usług korzystam przy obsłudze strony i
-          wiadomości, wyłącznie w niezbędnym zakresie:
+          Dane mogą być przekazywane podmiotom, z których usług korzystam przy obsłudze strony i wiadomości, wyłącznie w niezbędnym zakresie:
         </p>
         <ul>
-          <li>dostawca hostingu strony,</li>
-          <li>dostawca poczty e-mail / wysyłki formularza</li>
+          <li>Vercel Inc. (USA): hosting strony</li>
+          <li>OVH: poczta e-mail, na którą trafiają wiadomości z formularza.</li>
         </ul>
         <p>
-          Jeśli dostawcy mają siedzibę poza Europejskim Obszarem Gospodarczym, przekazanie danych
-          odbywa się z zastosowaniem odpowiednich zabezpieczeń przewidzianych w RODO (np. standardowe
-          klauzule umowne).
+          Vercel ma siedzibę poza Europejskim Obszarem Gospodarczym, więc przekazanie danych odbywa się z zastosowaniem zabezpieczeń przewidzianych w RODO (np. standardowe klauzule umowne lub mechanizmy certyfikacji dla przekazań do USA).
+        </p>
+        <p>
+          Dostawca hostingu może automatycznie rejestrować dane techniczne (np. adres IP, czas żądania) w logach serwera w celu zapewnienia bezpieczeństwa i działania strony.
         </p>
       </>
     ),

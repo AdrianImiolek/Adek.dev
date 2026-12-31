@@ -6,7 +6,7 @@ export const businessSchema = {
   description: 'Strony internetowe dla firm: projekt, wykonanie, publikacja i opieka.',
   email: 'contact@adek.dev',
   areaServed: { '@type': 'Country', name: 'Polska' },
-  founder: { '@type': 'Person', name: 'Adrian Imiolek' },
+  founder: { '@type': 'Person', name: 'Adrian Imiołek' },
   serviceType: ['Tworzenie stron internetowych', 'Projektowanie stron internetowych','Modernizacja stron', 'Opieka nad stroną'],
   telephone: "(+48) 729 339 772"
 };
@@ -14,7 +14,7 @@ export const businessSchema = {
 export const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
-  name: 'Adrian Imiolek',
+  name: 'Adrian Imiołek',
   url: 'https://adek.dev/o-mnie',
   jobTitle: 'Webdeveloper',
   worksFor: { '@type': 'Organization', name: 'Adek.dev', url: 'https://adek.dev' },
